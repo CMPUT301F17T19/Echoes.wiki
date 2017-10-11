@@ -2,10 +2,10 @@
 US 01.01.01
 As a participant, I want to add a new type of habit, giving it a brief title, reason, and date to start.
 UC 01.01.01
-| Item  | Description |
-| --- | ---|
-| Use Case Name  | Content Cell  |
-| Participating Actors  | Content Cell  |
+| Item | Description |
+| --- | --- |
+| Use Case Name | Content Cell |
+| Participating Actors | Content Cell |
 | Goal | Content Cell |
 | Trigger | Content Cell |
 | Precondition | Content Cell |
