@@ -15,7 +15,7 @@ UC 01.01.01
 
 US 01.02.01
 As a participant, I want a habit to have a plan for what days of the week it should regularly occur.
-
+*    entry    value
 US 01.03.01
 As a participant, I want to view a given habit and its details.
 
