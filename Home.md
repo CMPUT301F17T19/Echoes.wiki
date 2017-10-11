@@ -1,4 +1,4 @@
-###                                   Welcome to the Echoes wiki!
+###                  Welcome to the Echoes wiki!
 
 What is Echoes?
 
