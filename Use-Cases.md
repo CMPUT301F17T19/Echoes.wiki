@@ -194,7 +194,7 @@ As a participant, I want to filter my habit history list to show only habit even
 | Trigger | Participant types a key word and click on SEARCH FOR HABIT EVENT button |
 | Precondition | There are some habit histories in the list and participant wants to view the habit history list whose comment text contains a given word. |
 | Postcondition | A filtered history event list whose comment text contains a given word is displayed |
-| Basic Flow | Content Cell |
+| Basic Flow | 1. Participant enter a key word in the input box. <br/>2. Participant click SEARCH FOR HABIT ENENT button.<br/>3.System will filt the list based on the key word.<br/>4.Displays a list of habits containing that keyword.|
 | Exceptions | Content Cell |
 | Related User Stories | Content Cell |
 
