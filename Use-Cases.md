@@ -188,6 +188,16 @@ As a participant, I want to see a map of the habit events (that have locations) 
 
 * US 06.03.01
 As a participant, I want to see a map of the recent habit events (that have locations) from participants I am following.
+| Item | Description |
+| --- | --- |
+| Use Case Name | showEventOnMap |
+| Participating Actors | user |
+| Goal | Content Cell |
+| Trigger | Content Cell |
+| Precondition | Content Cell |
+| Postcondition | Content Cell |
+| Basic Flow | Content Cell |
+| Exceptions | Content Cell |
 
 * US 06.04.01
 As a participant, I want to highlight habit events of mine or by participants I am following that are within 5 km of my current location.
