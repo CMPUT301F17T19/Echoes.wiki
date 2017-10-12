@@ -161,8 +161,8 @@ As a participant, I want to view as a list my habit history, sorted in reverse c
 | Trigger | Participant clicks the HABIT HISTORY button in the main menu |
 | Precondition | Participant is log in and want to view the habit history |
 | Postcondition | a list of habit history is displayed on MY HABIT HISTORY page, and sorted in reverse chronological order|
-| Basic Flow | Content Cell |
-| Exceptions | Content Cell |
+| Basic Flow | 1. Participant clicks the HABIT HISTORY button in the main menu.<br/>2. System jumps to my habit history page and displays habit history list sorted in reverse chronological order. |
+| Exceptions | 2. No habit history to display.<br/>2.1 Displays an empty list. |
 | Related User Stories | Content Cell |
 
 * US 04.02.01
