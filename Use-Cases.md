@@ -177,8 +177,7 @@ As a participant, I want to optionally attach my current location to a habit eve
 | Trigger | user choose the attach location option|
 | Precondition | user choose the checkbox that attach the location,and user know where he/she is |
 | Postcondition | On success, the habit with the attachment of user’s location |
-| Basic Flow | 1.System has a checkbox for user to check if attach location<br/>2. User check the box<br/>
-3.System lists location around,prompting for a selection<br/>4. User browses and choose a correct location<br/>5.system attach the location to habit event|
+| Basic Flow | 1.System has a checkbox for user to check if attach location<br/>2. User check the box<br/>3.System lists location around,prompting for a selection<br/>4. User browses and choose a correct location<br/>5.system attach the location to habit event|
 | Exceptions | 2. User did not check the check box<br/>2.1 system will not attach location<br/>3.system found no location name around<br/>3.1 display no result |
 | Related User Stories | US 06.01.01
 As a participant, I want to optionally attach my current location to a habit event.|
