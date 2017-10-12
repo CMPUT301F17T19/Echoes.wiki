@@ -126,6 +126,7 @@ As a system administrator, I want the storage for each photographic image to be 
 ## Profile
 * US 03.01.01
 As a participant, I want to be uniquely identifiable.
+
 | Item | Description |
 | --- | --- |
 | Use Case Name | Profile |
