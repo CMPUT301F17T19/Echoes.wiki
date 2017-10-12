@@ -120,15 +120,6 @@
 | Exceptions |  |
 | Related User Stories | <ul><li>US 02.01.01 As a participant, I want to add a habit event to my habit history when I have done a habit as planned.<br/></li><li> US 02.02.01 As a participant, I want a habit event to have an optional comment of no more than 20 characters.<br/></li><li> US 02.03.01 As a participant, I want a habit event to have an optional photograph to record what happened.</li></ul>|
 
-* US 02.01.01
-As a participant, I want to add a habit event to my habit history when I have done a habit as planned.
-
-* US 02.02.01
-As a participant, I want a habit event to have an optional comment of no more than 20 characters.
-
-* US 02.03.01
-As a participant, I want a habit event to have an optional photograph to record what happened.
-
 * US 02.04.01
 As a participant, I want to view a given habit event and all its available details.
 
