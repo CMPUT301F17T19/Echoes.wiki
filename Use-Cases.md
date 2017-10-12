@@ -178,8 +178,8 @@ As a participant, I want to filter my habit history list to show only a particul
 | Trigger | Participant clicks the FILTER button in the my habit history page |
 | Precondition | There are some habit histories in the list  |
 | Postcondition | show a filtered list that contain only a particular type of habit|
-| Basic Flow | Content Cell |
-| Exceptions | Content Cell |
+| Basic Flow | 1. Participant clicks the FILTER button in my habit history page.<br/>2. Select a type of habit from HABIT TYPE pop-up menu.<br/>3. System jump to MY HABIT HISTORY page and display habit history list with a particular type of habit. |
+| Exceptions | 2. Participant want to cancel the selection.<br/>2.1 The pop-up menu disappear, show MY HABIT HISTORY page. |
 | Related User Stories | Content Cell |
 * US 04.03.01
 As a participant, I want to filter my habit history list to show only habit events whose comment text contains a given word.
