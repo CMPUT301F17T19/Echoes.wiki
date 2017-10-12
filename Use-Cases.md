@@ -170,8 +170,7 @@ As a participant, I want to view as a list my habit history, sorted in reverse c
 * US 04.02.01
 As a participant, I want to filter my habit history list to show only a particular type of habit.
 
-* UC 04.02.01
-
+### UC 04.02.01 Filter my habit history list
 | Item | Description |
 | --- | --- |
 | Use Case Name | Filter my habit history list |
@@ -186,8 +185,7 @@ As a participant, I want to filter my habit history list to show only a particul
 * US 04.03.01
 As a participant, I want to filter my habit history list to show only habit events whose comment text contains a given word.
 
-* UC 04.03.01
-
+### UC 04.03.01 Search for habit event
 | Item | Description |
 | --- | --- |
 | Use Case Name | Search for habit event |
