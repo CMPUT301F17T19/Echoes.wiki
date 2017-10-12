@@ -251,6 +251,17 @@ As a participant, I want to see a map of the recent habit events (that have loca
 * US 06.04.01
 As a participant, I want to highlight habit events of mine or by participants I am following that are within 5 km of my current location.
 
+| Item | Description |
+| --- | --- |
+| Use Case Name | highlightEvent |
+| Participating Actors | user |
+| Goal | highlight the event user wanted on the map |
+| Trigger | user choose the "highlight event" on the map UI |
+| Precondition | User or participants he is following has some habit event within 5 km and he is at the map screen|
+| Postcondition | On success, the system will highlight the filtered habit event on map |
+| Basic Flow | 1. System prompts the user to choose if he want to highlight some events<br/>2. user choose the  “highlight” option<br/>3. system highlight corresponding events on the map|
+| Exceptions | 3. user and his following participants has no event within 5 km<br/> 3.1 highlight nothing |
+| Related User Stories | US 06.04.01 |
 
 
 ## Offline Behaviour
