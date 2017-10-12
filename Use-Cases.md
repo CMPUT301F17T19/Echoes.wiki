@@ -46,7 +46,7 @@
 | Postcondition | On success, the details of the selected habit displayed |
 | Basic Flow | 1. Participant clicks a habit item in MY HABITS page. <br/>2. System displays the details of the selected habit (i.e. The habit title, the habit reason, the start date of the habit, the plan of the habit)|
 | Exceptions | <br/> |
-| Related User Stories | US 01.03.01: As a participant, I want to view a given habit and its details.|
+| Related User Stories | * US 01.03.01: As a participant, I want to view a given habit and its details.|
 
 * UC 01.04.01
 
