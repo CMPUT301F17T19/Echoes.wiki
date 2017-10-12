@@ -184,6 +184,19 @@ As a participant, I want to filter my habit history list to show only a particul
 * US 04.03.01
 As a participant, I want to filter my habit history list to show only habit events whose comment text contains a given word.
 
+* UC 04.03.01
+
+| Item | Description |
+| --- | --- |
+| Use Case Name | Search for habit event |
+| Participating Actors | participant    |
+| Goal | Filter the habit history list to show only habit events whose comment text contains a given word |
+| Trigger | Participant types a key word and click on SEARCH FOR HABIT EVENT button |
+| Precondition | There are some habit histories in the list and participant wants to view the habit history list whose comment text contains a given word. |
+| Postcondition | A filtered history event list whose comment text contains a given word is displayed |
+| Basic Flow | Content Cell |
+| Exceptions | Content Cell |
+| Related User Stories | Content Cell |
 
 
 ## Habit Following and Sharing
