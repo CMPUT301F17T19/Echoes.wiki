@@ -10,7 +10,7 @@
 ## [Habit History](#habit-history-1)
 * [UC 04.01.01 View my habit history](#uc-040101-view-my-habit-history)
 * [UC 04.02.01 Filter my habit history list](#uc-040201-filter-my-habit-history-list)
-* [UC 04.03.01 Search for habit event](#uc-040301-Search-for-habit-event)
+* [UC 04.03.01 Search for habit event](#uc-040301-search-for-habit-event)
 ## [Habit Following and Sharing](#habit-following-and-sharing-1)
 ## [Geolocation and Maps](#geolocation-and-maps-1)
 ## [Offline Behaviour](#offline-behaviour-1)
