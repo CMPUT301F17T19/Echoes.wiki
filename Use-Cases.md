@@ -8,6 +8,9 @@
 ## [Habit Events](#habit-events-1)
 ## [Profile](#profile-1)
 ## [Habit History](#habit-history-1)
+* [UC 04.01.01 Add New Habit](#uc-040101-View-my-habit-history)
+* [UC 04.02.01 View A Habit](#uc-040201-Filter-my-habit-history-list)
+* [UC 04.03.01 Edit A Habit](#uc-040301-Search-for-habit-event)
 ## [Habit Following and Sharing](#habit-following-and-sharing-1)
 ## [Geolocation and Maps](#geolocation-and-maps-1)
 ## [Offline Behaviour](#offline-behaviour-1)
@@ -151,8 +154,7 @@ As a participant, I want to be uniquely identifiable.
 * US 04.01.01
 As a participant, I want to view as a list my habit history, sorted in reverse chronological order (most recent coming first).
 
-* UC 04.01.01
-
+### UC 04.01.01 View my habit history
 | Item | Description |
 | --- | --- |
 | Use Case Name | View my habit history |
