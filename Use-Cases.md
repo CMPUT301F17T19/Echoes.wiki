@@ -63,6 +63,18 @@ As a system administrator, I want the storage for each photographic image to be 
 
 
 ## Profile
+
+| Item | Description |
+| --- | --- |
+| Use Case Name | Content Cell |
+| Participating Actors | Content Cell |
+| Goal | Content Cell |
+| Trigger | Content Cell |
+| Precondition | Content Cell |
+| Postcondition | Content Cell |
+| Basic Flow | Content Cell |
+| Exceptions | Content Cell |
+
 US 03.01.01
 As a participant, I want to be uniquely identifiable.
 
