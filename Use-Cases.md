@@ -1,8 +1,4 @@
 ## Habits
-US 01.01.01
-As a participant, I want to add a new type of habit, giving it a brief title, reason, and date to start.
-
-UC 01.01.01
 
 | Item | Description |
 | --- | --- |
@@ -14,6 +10,9 @@ UC 01.01.01
 | Postcondition | Content Cell |
 | Basic Flow | Content Cell |
 | Exceptions | Content Cell |
+
+US 01.01.01
+As a participant, I want to add a new type of habit, giving it a brief title, reason, and date to start.
 
 US 01.02.01
 As a participant, I want a habit to have a plan for what days of the week it should regularly occur.
