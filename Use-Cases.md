@@ -1,15 +1,18 @@
-## [Habits](#Habits)
+## [Habits](#habits-1)
 * [UC 01.01 Add New Habit](#uc-0101-add-new-habit)
 * [UC 01.02 View A Habit](#uc-0102-view-a-habit)
 * [UC 01.03 Edit A Habit](#uc-0103-edit-a-habit)
 * [UC 01.04 Delete A Habit](#uc-0104-delete-a-habit)
 * [UC 01.05 ToDoList For Today](#uc-0105-todolist-foe-today)
 * [UC 01.06 View My Habits List](#uc-0106-view-my-habits-list)
-* [Profile](#Profile)
-
+## [Habit Events](#habit-events-1)
+## [Profile](#profile-1)
+## [Habit History](#habit-history-1)
+## [Habit Following and Sharing](#habit-following-and-sharing-1)
+## [Geolocation and Maps](#geolocation-and-maps-1)
+## [Offline Behaviour](#offline-behaviour-1)
 
 ## Habits
-
 | Item | Description |
 | --- | --- |
 | Use Case Name | Content Cell |
