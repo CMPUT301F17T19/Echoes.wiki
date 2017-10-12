@@ -137,6 +137,7 @@ As a participant, I want to be uniquely identifiable.
 | Postcondition | Once the attempt has been made, the system will assign a unique identification number for the Participant |
 | Basic Flow | 1.Participant enters a username <br/>2.Participant click sign up/new user button in the user login screen <br/>3.The system will automatically assigns an unique identification number for the participant and the identification number will be binded with that participant <br/>5.The system will later store all that participant   data using this identification number <br/>6.Other participants can find that participant through this identification number |
 | Exceptions | 1.The username cannot be longer than 15 characters. <br/>1.1System will display error message <br/>  1.2System will prompt user to enter a new name |
+| Related User Stories | US 03.01.01 |
 
 
 
