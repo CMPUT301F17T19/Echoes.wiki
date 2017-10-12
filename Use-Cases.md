@@ -151,8 +151,6 @@ As a participant, I want to be uniquely identifiable.
 
 
 ## Habit History
-* US 04.01.01
-As a participant, I want to view as a list my habit history, sorted in reverse chronological order (most recent coming first).
 
 ### UC 04.01.01 View my habit history
 | Item | Description |
@@ -167,8 +165,6 @@ As a participant, I want to view as a list my habit history, sorted in reverse c
 | Exceptions | 2. No habit history to display.<br/>2.1 Displays an empty list. |
 | Related User Stories | Content Cell |
 
-* US 04.02.01
-As a participant, I want to filter my habit history list to show only a particular type of habit.
 
 ### UC 04.02.01 Filter my habit history list
 | Item | Description |
@@ -182,8 +178,7 @@ As a participant, I want to filter my habit history list to show only a particul
 | Basic Flow | 1. Participant clicks the FILTER button in my habit history page.<br/>2. Select a type of habit from HABIT TYPE pop-up menu.<br/>3. System jump to MY HABIT HISTORY page and display habit history list with a particular type of habit. |
 | Exceptions | 2. Participant want to cancel the selection.<br/>2.1 The pop-up menu disappear, show MY HABIT HISTORY page. |
 | Related User Stories | Content Cell |
-* US 04.03.01
-As a participant, I want to filter my habit history list to show only habit events whose comment text contains a given word.
+
 
 ### UC 04.03.01 Search for habit event
 | Item | Description |
