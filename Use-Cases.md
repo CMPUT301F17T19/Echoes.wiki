@@ -242,11 +242,12 @@ As a participant, I want to see a map of the recent habit events (that have loca
 | Use Case Name | showEventOnMap |
 | Participating Actors | user |
 | Goal | display the habit events(has location) user wanted on the map |
-| Trigger | user choose the show “filtered habit” option on the map UI |
+| Trigger | user choose the show “filtered habit” option/"recent habit" on the map UI |
 | Precondition | User knows what he/she wants to be shown and he is at the map screen|
-| Postcondition | On success, the system will display the filtered habit event (has location） on map |
-| Basic Flow | 1. System prompts the user to choose what kind of event he wants to be shown</br>2.|
-| Exceptions | Content Cell |
+| Postcondition | On success, the system will display the filtered habit event/recent habit event (has location） on map |
+| Basic Flow | 1. System prompts the user to choose what kind of event he wants to be shown<br/>2. user choose the  “filtered habit” option/"recent habit"<br/>3.system displays corresponding events on the map|
+| Exceptions | 3. user has nobody following/no recent event<br/> 3.1 display nothing |
+| Related User Stories | US 06.02.01, US 06.03.01 |
 
 
 * US 06.04.01
