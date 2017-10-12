@@ -3,7 +3,7 @@
 * [UC 01.02 View A Habit](#uc-0102-view-a-habit)
 * [UC 01.03 Edit A Habit](#uc-0103-edit-a-habit)
 * [UC 01.04 Delete A Habit](#uc-0104-delete-a-habit)
-* [UC 01.05 ToDoList For Today](#uc-0105-todolist-foe-today)
+* [UC 01.05 ToDoList For Today](#uc-0105-todolist-for-today)
 * [UC 01.06 View My Habits List](#uc-0106-view-my-habits-list)
 ## [Habit Events](#habit-events-1)
 ## [Profile](#profile-1)
