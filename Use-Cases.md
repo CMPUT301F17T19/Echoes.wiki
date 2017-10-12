@@ -146,6 +146,7 @@ As a participant, I want to be uniquely identifiable.
 As a participant, I want to view as a list my habit history, sorted in reverse chronological order (most recent coming first).
 
 * UC 04.01.01
+
 | Item | Description |
 | --- | --- |
 | Use Case Name | View my habit history |
