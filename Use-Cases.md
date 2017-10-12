@@ -168,6 +168,27 @@ As a participant, I want to view as a list the habit statuses of the participant
 ## Geolocation and Maps
 * US 06.01.01
 As a participant, I want to optionally attach my current location to a habit event.
+| Item | Description |
+| --- | --- |
+| Use Case Name | attachLocation|
+| Participating Actors | user|
+| Goal | user attach the location when post habit event |
+| Trigger | user choose the attach location option|
+| Precondition | user choose the checkbox that attach the location,and user know where he/she is |
+| Postcondition | On success, the habit with the attachment of user’s location |
+| Basic Flow | 1.System has a checkbox for user to check if attach location
+2. User check the box
+3.System lists location around,prompting for a selection 
+4. User browses and choose a correct location 
+5.system attach the location to habit event|
+| Exceptions | 2. User did not check the check box
+2.1 system will not attach location
+3.system found no location name around
+3.1 display no result |
+| Related User Stories | US 06.01.01
+As a participant, I want to optionally attach my current location to a habit event.
+ |
+
 
 * US 06.02.01
 As a participant, I want to see a map of the habit events (that have locations) from my filtered habit history list.
