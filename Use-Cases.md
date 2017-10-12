@@ -46,7 +46,7 @@
 | Postcondition | On success, the details of the selected habit displayed |
 | Basic Flow | 1. Participant clicks a habit item in MY HABITS page. <br/>2. System displays the details of the selected habit (i.e. The habit title, the habit reason, the start date of the habit, the plan of the habit)|
 | Exceptions | <br/> |
-| Related User Stories | * US 01.03.01: As a participant, I want to view a given habit and its details.|
+| Related User Stories | - US 01.03.01: As a participant, I want to view a given habit and its details.|
 
 * UC 01.04.01
 
@@ -60,7 +60,7 @@
 | Postcondition | On success, the changes made for the selected habit saved in database and My Habits List |
 | Basic Flow | 1. Participant clicks a habit item in MY HABITS page. <br/>2. System displays the details of the selected habit (i.e. The habit title, the habit reason, the start date of the habit, the plan of the habit) <br/>3. Participant edits the title of the habit. <br/>4. Participant edits the reason of the habit. <br/>5. Participant clicks the date pull down menu. <br/>6. System lists future dates, prompting for a selection. <br/>7. Participant browses and selects a new date to start this habit. <br/>8. System shows the selected date for this habit to start. <br/>9. Participant re-chooses the days of the week that this habit should occur. <br/>10. Participant clicks the save button. <br/>11. System saves the changes made for the selected habit, goes back to MY HABITS page, and updates the selected habit in MY HABITS list. |
 | Exceptions | 3. The habit title has more than 20 character. <br/>3.1 System displays an error and prompts Participant to enter the title with no more than 20 characters. <br/>3.2 System waits in Create Habit Page until Participant enters the title with no more than 20 characters. <br/>3.3 Participant clicks the Cancel button to cancel the edition of the selected habit. <br/>3.4 System goes back to MY HABITS page and shows the list of Participant's old habits. <br/>4. The habit reason has more than 30 character. <br/>4.1 System displays an error and prompts Participant to enter the reason with no more than 30 characters. <br/>4.2 System waits in Create Habit Page until Participant enters the reason with no more than 30 characters. <br/>4.3 Participant clicks the Cancel button to cancel the edition of the selected habit. <br/>4.4 System goes back to MY HABITS page and shows the list of Participant's old habits. |
-| Related User Stories | US 01.04.01: As a participant, I want to edit the details of a habit of mine. |
+| Related User Stories | - US 01.04.01: As a participant, I want to edit the details of a habit of mine. |
 
 * UC 01.05.01
 
@@ -74,7 +74,7 @@
 | Postcondition | On success, the selected habit deleted |
 | Basic Flow | 1. Participant clicks the delete button next to the habit item in MY HABITS page. <br/>2. System deletes the selected habit item from MY HABITS list and database. |
 | Exceptions | <br/> |
-| Related User Stories | US 01.05.01: As a participant, I want to delete a habit of mine. |
+| Related User Stories | - US 01.05.01: As a participant, I want to delete a habit of mine. |
 
 UC 01.07.01
 
@@ -88,7 +88,7 @@ UC 01.07.01
 | Postcondition | On success, a list of habits that Participant needs to do today displayed |
 | Basic Flow | 1. Participant clicks the TO DO TODAY button in Main Menu. <br/>2. System lists a list of habits that Participant needs to do today. |
 | Exceptions | 2. There is no habit needs to do today. <br/>2.1 System displays an empty todo-list. |
-| Related User Stories | US 01.07.01: As a participant, I want to see what habits I need to do today. |
+| Related User Stories | - US 01.07.01: As a participant, I want to see what habits I need to do today. |
 
 UC 01.08.01
 
@@ -102,7 +102,7 @@ UC 01.08.01
 | Postcondition | On success, a list of Participant's habits and habit statuses displayed |
 | Basic Flow | 1. Participant clicks the View My Habits button in Main Menu. <br/>2. System lists a list of Participant's habits, under each habit, a statistical number and a visual bar shows how closely Participant follows the plan. |
 | Exceptions | 2. Participant has no habit. <br/>2.1 System displays an empty My Habit list. |
-| Related User Stories | US 01.08.01: As a participant, I want for each habit type, a visual and statistical habit status indicator to show how closely I am following its plan. |
+| Related User Stories | - US 01.08.01: As a participant, I want for each habit type, a visual and statistical habit status indicator to show how closely I am following its plan. |
 
 ## Habit Events
 * US 02.01.01
