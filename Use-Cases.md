@@ -22,7 +22,7 @@
 | Exceptions | Content Cell |
 | Related User Stories | Content Cell |
 
-## UC 01.01 Add New Habit
+### UC 01.01 Add New Habit
 | Item | Description |
 | --- | --- |
 | Use Case Name | Add New Habit |
@@ -33,9 +33,9 @@
 | Postcondition | On success, a new type of habit added to database and My Habits List |
 | Basic Flow | 1. Participant clicks Add Button in MY HABITS page. <br/>2. System shows a new page that prompts the participant to enter the title, reason, date to start and plan of this new type of habit. <br/>3. Participant enters the title of the habit. <br/>4. Participant enters the reason of the habit. <br/>5. Participant click the date pull down menu. <br/>6. System lists future dates, prompting for a selection. <br/>7. Participant browses and selects a date to start this habit. <br/>8. System shows the selected date for this habit to start. <br/>9. Participant chooses the days of the week that this habit should occur. <br/>10. Participant clicks the save button. <br/>11. System saves this new habit, goes back to MY HABITS page, and shows the newly created habit at the end of my habits list. |
 | Exceptions | 3. The habit title has more than 20 character. <br/>3.1 System displays an error and prompts Participant to enter the title with no more than 20 characters. <br/>3.2 System waits in Create Habit Page until Participant enters the title with no more than 20 characters. <br/>3.3 Participant clicks the Cancel button to cancel the creation of this new habit. <br/>3.4 System goes back to MY HABITS page and shows the list of Participant's old habits. <br/>4. The habit reason has more than 30 character. <br/>4.1 System displays an error and prompts Participant to enter the reason with no more than 30 characters. <br/>4.2 System waits in Create Habit Page until Participant enters the reason with no <br/>more than 30 characters. <br/>4.3 Participant clicks the Cancel button to cancel the creation of this new habit. <br/>4.4 System goes back to MY HABITS page and shows the list of Participant's old habits. <br/>5. Participant did not select a date to start. <br/>5.1 System uses the date that this new habit created and proceeds. |
-| Related User Stories | <ul><li> US 01.01.01: As a participant, I want to add a new type of habit, giving it a brief title, reason, and date to start. <br/></li><li> US 01.02.01: As a participant, I want a habit to have a plan for what days of the week it should regularly occur. <br/></li><li> - US 01.06.01: As a participant, I want a habit title to be no more than 20 characters and habit reason to be no more than 30 characters.</li></ul> |
+| Related User Stories | <ul><li> US 01.01.01: As a participant, I want to add a new type of habit, giving it a brief title, reason, and date to start. <br/></li><li> US 01.02.01: As a participant, I want a habit to have a plan for what days of the week it should regularly occur. <br/></li><li> US 01.06.01: As a participant, I want a habit title to be no more than 20 characters and habit reason to be no more than 30 characters.</li></ul> |
 
-##UC 01.02 View A Habit
+### UC 01.02 View A Habit
 | Item | Description |
 | --- | --- |
 | Use Case Name | View A Habit |
@@ -48,7 +48,7 @@
 | Exceptions | <br/> |
 | Related User Stories | <ul><li> US 01.03.01: As a participant, I want to view a given habit and its details.</li></ul> |
 
-## UC 01.03 Edit A Habit
+### UC 01.03 Edit A Habit
 | Item | Description |
 | --- | --- |
 | Use Case Name | Edit A Habit |
@@ -61,7 +61,7 @@
 | Exceptions | 3. The habit title has more than 20 character. <br/>3.1 System displays an error and prompts Participant to enter the title with no more than 20 characters. <br/>3.2 System waits in Create Habit Page until Participant enters the title with no more than 20 characters. <br/>3.3 Participant clicks the Cancel button to cancel the edition of the selected habit. <br/>3.4 System goes back to MY HABITS page and shows the list of Participant's old habits. <br/>4. The habit reason has more than 30 character. <br/>4.1 System displays an error and prompts Participant to enter the reason with no more than 30 characters. <br/>4.2 System waits in Create Habit Page until Participant enters the reason with no more than 30 characters. <br/>4.3 Participant clicks the Cancel button to cancel the edition of the selected habit. <br/>4.4 System goes back to MY HABITS page and shows the list of Participant's old habits. |
 | Related User Stories | <ul><li> US 01.04.01: As a participant, I want to edit the details of a habit of mine.</li></ul> |
 
-## UC 01.04 Delete A Habit
+### UC 01.04 Delete A Habit
 | Item | Description |
 | --- | --- |
 | Use Case Name | Delete A Habit |
@@ -74,7 +74,7 @@
 | Exceptions | <br/> |
 | Related User Stories | <ul><li> US 01.05.01: As a participant, I want to delete a habit of mine.</li></ul> |
 
-## UC 01.05 ToDoList For Today
+### UC 01.05 ToDoList For Today
 | Item | Description |
 | --- | --- |
 | Use Case Name | ToDoList For Today |
@@ -87,7 +87,7 @@
 | Exceptions | 2. There is no habit needs to do today. <br/>2.1 System displays an empty todo-list. |
 | Related User Stories | <ul><li> US 01.07.01: As a participant, I want to see what habits I need to do today.</li></ul> |
 
-## UC 01.06 View My Habits List
+### UC 01.06 View My Habits List
 | Item | Description |
 | --- | --- |
 | Use Case Name | View My Habits List |
