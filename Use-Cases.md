@@ -147,11 +147,11 @@ As a participant, I want to view as a list my habit history, sorted in reverse c
 | Item | Description |
 | --- | --- |
 | Use Case Name | View my habit history |
-| Participating Actors | participant    |
+| Participating Actors | participant |
 | Goal | Participant view the habit history as a list sorted in reverse chronological order |
 | Trigger | Participant clicks the HABIT HISTORY button in the main menu |
-| Precondition | Participant is log in  |
-| Postcondition | a list of habit history is displayed on MY HABIT HISTORY page, and sorted in reverse chronological order|
+| Precondition | Participant is log in |
+| Postcondition | a list of habit history is displayed on MY HABIT HISTORY page, <br/> and sorted in reverse chronological order|
 | Basic Flow | Content Cell |
 | Exceptions | Content Cell |
 | Related User Stories | Content Cell |
