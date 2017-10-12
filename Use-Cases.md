@@ -195,7 +195,7 @@ As a participant, I want to filter my habit history list to show only habit even
 | Precondition | There are some habit histories in the list and participant wants to view the habit history list whose comment text contains a given word. |
 | Postcondition | A filtered history event list whose comment text contains a given word is displayed |
 | Basic Flow | 1. Participant enter a key word in the input box. <br/>2. Participant click SEARCH FOR HABIT ENENT button.<br/>3.System will filt the list based on the key word.<br/>4.Displays a list of habits containing that keyword.|
-| Exceptions | Content Cell |
+| Exceptions |  1. Participant click SEARCH FOR HABIT ENENT button without enter a key word in the input box.<br/>1.1 system displays an error and prompts participant to enter the key word.<br/>1.2 System wait until participant enters the key word.<br/>1.3 Participant give up search.<br/>1.4 Do not change the display.  |
 | Related User Stories | Content Cell |
 
 
