@@ -159,7 +159,7 @@ As a participant, I want to view as a list my habit history, sorted in reverse c
 | Participating Actors | participant    |
 | Goal | Participant view the habit history as a list sorted in reverse chronological order |
 | Trigger | Participant clicks the HABIT HISTORY button in the main menu |
-| Precondition | Participant is log in  |
+| Precondition | Participant is log in and want to view the habit history |
 | Postcondition | a list of habit history is displayed on MY HABIT HISTORY page, and sorted in reverse chronological order|
 | Basic Flow | Content Cell |
 | Exceptions | Content Cell |
