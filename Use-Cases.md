@@ -35,35 +35,8 @@ As a participant, I want a habit title to be no more than 20 characters and habi
 | Trigger | Participant clicks the add new habit button |
 | Precondition | Participant wants to add a new type of habit |
 | Postcondition | On success, a new type of habit added to database and My Habits List |
-| Basic Flow | 1. Participant clicks Add Button in MY HABITS page. <br/>
-               2. System shows a new page that prompts the participant to enter the title, <br/>
-                  reason, date to start and plan of this new type of habit. <br/>
-               3. Participant enters the title of the habit. <br/>
-               4. Participant enters the reason of the habit. <br/>
-               5. Participant click the date pull down menu. <br/>
-               6. System lists future dates, prompting for a selection. <br/>
-               7. Participant browses and selects a date to start this habit. <br/>
-               8. System shows the selected date for this habit to start. <br/>
-               9. Participant chooses the days of the week that this habit should occur. <br/>
-               10. Participant clicks the save button. <br/>
-               11. System saves this new habit, goes back to MY HABITS page, and shows the <br/>
-                   newly created habit at the end of my habits list. |
-| Exceptions | 3. The habit title has more than 20 character. <br/>
-               3.1 System displays an error and prompts Participant to enter the title with no <br/>
-                   more than 20 characters. <br/>
-               3.2 System waits in Create Habit Page until Participant enters the title with no <br/>
-                   more than 20 characters. <br/>
-               3.3 Participant clicks the Cancel button to cancel the creation of this new habit. <br/>
-               3.4 System goes back to MY HABITS page and shows the list of Participant's old habits. <br/>
-               4. The habit reason has more than 30 character. <br/>
-               4.1 System displays an error and prompts Participant to enter the reason with no <br/>
-                   more than 30 characters. <br/>
-               4.2 System waits in Create Habit Page until Participant enters the reason with no <br/>
-                   more than 30 characters. <br/>
-               4.3 Participant clicks the Cancel button to cancel the creation of this new habit. <br/>
-               4.4 System goes back to MY HABITS page and shows the list of Participant's old habits. <br/>
-               5. Participant did not select a date to start. <br/>
-               5.1 System uses the date that this new habit created and proceeds. <br/>|
+| Basic Flow | 1. Participant clicks Add Button in MY HABITS page. <br/>2. System shows a new page that prompts the participant to enter the title, <br/>reason, date to start and plan of this new type of habit. <br/>3. Participant enters the title of the habit. <br/>4. Participant enters the reason of the habit. <br/>5. Participant click the date pull down menu. <br/>6. System lists future dates, prompting for a selection. <br/>7. Participant browses and selects a date to start this habit. <br/>8. System shows the selected date for this habit to start. <br/>9. Participant chooses the days of the week that this habit should occur. <br/>10. Participant clicks the save button. <br/>11. System saves this new habit, goes back to MY HABITS page, and shows the <br/>newly created habit at the end of my habits list. |
+| Exceptions | 3. The habit title has more than 20 character. <br/>3.1 System displays an error and prompts Participant to enter the title with no <br/>more than 20 characters. <br/>3.2 System waits in Create Habit Page until Participant enters the title with no <br/>more than 20 characters. <br/>3.3 Participant clicks the Cancel button to cancel the creation of this new habit. <br/>3.4 System goes back to MY HABITS page and shows the list of Participant's old habits. <br/>4. The habit reason has more than 30 character. <br/>4.1 System displays an error and prompts Participant to enter the reason with no <br/>more than 30 characters. <br/>4.2 System waits in Create Habit Page until Participant enters the reason with no <br/>more than 30 characters. <br/>4.3 Participant clicks the Cancel button to cancel the creation of this new habit. <br/>4.4 System goes back to MY HABITS page and shows the list of Participant's old habits. <br/>5. Participant did not select a date to start. <br/>5.1 System uses the date that this new habit created and proceeds. <br/>|
 | Related User Stories | US 01.01.01, US 01.02.01, US 01.06.01|
 
 * US 01.03.01
@@ -79,9 +52,7 @@ As a participant, I want to view a given habit and its details.
 | Trigger | Participant clicks a habit item in the MY HABITS list |
 | Precondition | Participant wants to view the details of the selected habit |
 | Postcondition | On success, the details of the selected habit displayed |
-| Basic Flow | 1. Participant clicks a habit item in MY HABITS page. <br/>
-               2. System displays the details of the selected habit (i.e. The habit title, the habit reason, <br/>
-                  the start date of the habit, the plan of the habit) <br/> |
+| Basic Flow | 1. Participant clicks a habit item in MY HABITS page. <br/>2. System displays the details of the selected habit (i.e. The habit title, the habit reason, <br/>the start date of the habit, the plan of the habit) <br/> |
 | Exceptions | <br/> |
 | Related User Stories | US 01.03.01|
 
