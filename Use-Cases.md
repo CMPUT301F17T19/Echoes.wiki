@@ -202,16 +202,18 @@ As a participant, I want to see a map of the habit events (that have locations) 
 
 * US 06.03.01
 As a participant, I want to see a map of the recent habit events (that have locations) from participants I am following.
+
 | Item | Description |
 | --- | --- |
 | Use Case Name | showEventOnMap |
 | Participating Actors | user |
-| Goal | Content Cell |
-| Trigger | Content Cell |
-| Precondition | Content Cell |
-| Postcondition | Content Cell |
-| Basic Flow | Content Cell |
+| Goal | display the habit events(has location) user wanted on the map |
+| Trigger | user choose the show “filtered habit” option on the map UI |
+| Precondition | User knows what he/she wants to be shown and he is at the map screen|
+| Postcondition | On success, the system will display the filtered habit event (has location） on map |
+| Basic Flow | 1. System prompts the user to choose what kind of event he wants to be shown</br>2.|
 | Exceptions | Content Cell |
+
 
 * US 06.04.01
 As a participant, I want to highlight habit events of mine or by participants I am following that are within 5 km of my current location.
