@@ -162,6 +162,19 @@ As a participant, I want to view as a list my habit history, sorted in reverse c
 * US 04.02.01
 As a participant, I want to filter my habit history list to show only a particular type of habit.
 
+* UC 04.02.01
+
+| Item | Description |
+| --- | --- |
+| Use Case Name | Filter my habit history list |
+| Participating Actors | participant    |
+| Goal | Participant view only a particular type of habit |
+| Trigger | Participant clicks the FILTER button in the my habit history page |
+| Precondition | There are some habit histories in the list  |
+| Postcondition | show a filtered list that contain only a particular type of habit|
+| Basic Flow | Content Cell |
+| Exceptions | Content Cell |
+| Related User Stories | Content Cell |
 * US 04.03.01
 As a participant, I want to filter my habit history list to show only habit events whose comment text contains a given word.
 
