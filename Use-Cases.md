@@ -227,10 +227,10 @@
 | Goal | Participant view only a particular type of habit |
 | Trigger | Participant clicks the FILTER button in the my habit history page |
 | Precondition | There are some habit histories in the list  |
-| Postcondition | show a filtered list that contain only a particular type of habit|
+| Postcondition | show a filtered list that contains only a particular type of habit|
 | Basic Flow | 1. Participant clicks the FILTER button in my habit history page.<br/>2. Select a type of habit from HABIT TYPE pop-up menu.<br/>3. System jump to MY HABIT HISTORY page and display habit history list with a particular type of habit. |
-| Exceptions | 2. Participant want to cancel the selection.<br/>2.1 The pop-up menu disappear, show MY HABIT HISTORY page. |
-| Related User Stories | Content Cell |
+| Exceptions | 2. Participant want to cancel the selection.<br/>2.1 The pop-up menu disappears, show MY HABIT HISTORY page. |
+| Related User Stories | UC 04.01.01 |
 
 
 ### UC 04.03.01 Search for habit event
@@ -239,12 +239,12 @@
 | Use Case Name | Search for habit event |
 | Participating Actors | participant    |
 | Goal | Filter the habit history list to show only habit events whose comment text contains a given word |
-| Trigger | Participant types a key word and click on SEARCH FOR HABIT EVENT button |
+| Trigger | Participant types a keyword and click on SEARCH FOR HABIT EVENT button |
 | Precondition | There are some habit histories in the list and participant wants to view the habit history list whose comment text contains a given word. |
 | Postcondition | A filtered history event list whose comment text contains a given word is displayed |
-| Basic Flow | 1. Participant enter a key word in the input box. <br/>2. Participant click SEARCH FOR HABIT ENENT button.<br/>3.System will filt the list based on the key word.<br/>4.Displays a list of habits containing that keyword.|
+| Basic Flow | 1. The participant enters a keyword in the input box. <br/>2. Participant click SEARCH FOR HABIT ENENT button.<br/>3.System will filt the list based on the keyword.<br/>4.Displays a list of habits containing that keyword.|
 | Exceptions |  1. Participant click SEARCH FOR HABIT ENENT button without enter a key word in the input box.<br/>1.1 system displays an error and prompts participant to enter the key word.<br/>1.2 System wait until participant enters the key word.<br/>1.3 Participant give up search.<br/>1.4 Do not change the display.  |
-| Related User Stories | Content Cell |
+| Related User Stories | UC 04.01.01 |
 
 
 
