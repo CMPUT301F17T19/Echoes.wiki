@@ -27,6 +27,7 @@
 
 ## [Geolocation and Maps](#geolocation-and-maps-1)
 * [UC 06.01.01 attach location](#us-060101-attach-location)
+* [UC 06.02.01 show event on map](#us-06-01-01-show-event-on-map)
 
 ## [Offline Behaviour](#offline-behaviour-1)
 * [UC 07.01 Offline Behavior](#uc-0701-offline-behaviour)
@@ -302,7 +303,7 @@ As a participant, I want to optionally attach my current location to a habit eve
 
 
 
-* US 06.02.01
+### US 06.01.01 show event on map
 As a participant, I want to see a map of the habit events (that have locations) from my filtered habit history list.
 
 * US 06.03.01
