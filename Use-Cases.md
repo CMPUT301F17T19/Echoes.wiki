@@ -274,7 +274,8 @@ As a participant, I want to view as a list the habit statuses of the participant
 
 
 ## Geolocation and Maps
-* US 06.01.01
+
+### US 06.01.01 attach location
 As a participant, I want to optionally attach my current location to a habit event.
 
 | Item | Description |
