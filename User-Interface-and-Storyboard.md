@@ -7,7 +7,7 @@
 * [Map Mockup](#map-mockup)
 * [Habit Details Mockup](#habit-details-mockup)
 * [Today TODO List Mockup](#today-todo-list-mockup)
-* [Following Request Mockup]()
+* [Following Request Mockup](#following-request-mockup)
 
 ## [Storyboard](#storyboard-1)
 
