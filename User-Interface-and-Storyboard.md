@@ -5,6 +5,7 @@
 * [Habit History Mockup](#habit-history-mockup)
 * [Habit Event Detail Mockup](#habit-event-detail-mockup)
 * [Map Mockup](#map-mockup)
+* [Add New/Edit Habit]
 
 ## [Storyboard](#storyboard-1)
 
