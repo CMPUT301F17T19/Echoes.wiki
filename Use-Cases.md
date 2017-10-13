@@ -161,7 +161,7 @@
 | Trigger | From habit history, user clicks on a habit event, and selects delete |
 | Precondition | User wants to delete a habit event |
 | Postcondition | Habit event is removed from the app |
-| Basic Flow | Content Cell |
+| Basic Flow | 1. from the Habit History screen, the user clicks on a habit event </br> 2. the app displays information about that habit event </br> 3. the user clicks "delete" </br> 4. the habit event is removed from their habit history </br> |
 | Exceptions | </br> |
 | Related User Stories | US 02.06.01 As a participant, I want to delete a habit event of mine. |
 
