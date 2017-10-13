@@ -26,9 +26,9 @@
 
 
 ## [Geolocation and Maps](#geolocation-and-maps-1)
-* [US 06.01.01 Attach Location](#us-060101-attach-location)
-* [US 06.02.01 Show Event on Map](#us-060101-show-event-on-map)
-* [US 06.04.01 Highlight Event](#us-060401-highlight-event)
+* [UC 06.01.01 Attach Location](#us-060101-attach-location)
+* [UC 06.02.01 Show Event on Map](#us-060101-show-event-on-map)
+* [UC 06.04.01 Highlight Event](#us-060401-highlight-event)
 
 ## [Offline Behaviour](#offline-behaviour-1)
 * [UC 07.01 Offline Behavior](#uc-0701-offline-behaviour)
@@ -287,7 +287,7 @@ As a participant, I want to view as a list the habit statuses of the participant
 
 ## Geolocation and Maps
 
-### US 06.01.01 attach location
+### UC 06.01.01 attach location
 As a participant, I want to optionally attach my current location to a habit event.
 
 | Item | Description |
@@ -304,10 +304,10 @@ As a participant, I want to optionally attach my current location to a habit eve
 
 
 
-### US 06.01.01 show event on map
+### UC 06.01.01 show event on map
 As a participant, I want to see a map of the habit events (that have locations) from my filtered habit history list.
 
-* US 06.03.01
+* UC 06.03.01
 As a participant, I want to see a map of the recent habit events (that have locations) from participants I am following.
 
 | Item | Description |
@@ -323,7 +323,7 @@ As a participant, I want to see a map of the recent habit events (that have loca
 | Related User Stories | US 06.02.01, US 06.03.01 |
 
 
-### US 06.04.01 highlight event
+### UC 06.04.01 highlight event
 As a participant, I want to highlight habit events of mine or by participants I am following that are within 5 km of my current location.
 
 | Item | Description |
