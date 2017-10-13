@@ -1,20 +1,20 @@
 ## Major Use Cases / Minimum Viable Product
    ### Project Part 4:
-### [Habits](#habits-1)
-* [UC 01.01 Add New Habit](#uc-0101-add-new-habit)
-* [UC 01.02 View A Habit](#uc-0102-view-a-habit)
-* [UC 01.03 Edit A Habit](#uc-0103-edit-a-habit)
-* [UC 01.04 Delete A Habit](#uc-0104-delete-a-habit)
-* [UC 01.05 ToDoList For Today](#uc-0105-todolist-for-today)
-* [UC 01.06 View My Habits List](#uc-0106-view-my-habits-list)
-### [Habit Events](#habit-events-1)
-* [UC 2.01 Add New Habit Event](#uc-201-add-habit-event)
-* [UC 2.02 View Habit Event](#uc-202-view-habit-event)
-* [UC 2.03 Edit Habit Event](#uc-203-edit-habit-event)
-* [UC 2.04 Delete Habit Event](#uc-204-delete-habit-event)
+### Habits
+* UC 01.01 Add New Habit
+* UC 01.02 View A Habit
+* UC 01.03 Edit A Habit
+* UC 01.04 Delete A Habit
+* UC 01.05 ToDoList For Today
+* UC 01.06 View My Habits List
+### Habit Events
+* UC 2.01 Add New Habit Event
+* UC 2.02 View Habit Event
+* UC 2.03 Edit Habit Event
+* UC 2.04 Delete Habit Event
 
-### [Profile](#profile-1)
-* [UC 03.01 User Profile](#uc-0301-user-profile)
+### Profile
+* UC 03.01 User Profile
 
    ### Project Part 5:
 TBD
