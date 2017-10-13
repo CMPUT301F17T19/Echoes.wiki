@@ -216,7 +216,7 @@
 | Postcondition | a list of habit history is displayed on MY HABIT HISTORY page, and sorted in reverse chronological order|
 | Basic Flow | 1. Participant clicks the HABIT HISTORY button in the main menu.<br/>2. System jumps to my habit history page and displays habit history list sorted in reverse chronological order. |
 | Exceptions | 2. No habit history to display.<br/>2.1 Displays an empty list. |
-| Related User Stories | Content Cell |
+| Related User Stories | UC 04.02.01<br/>UC 04.03.01 |
 
 
 ### UC 04.02.01 Filter my habit history list
