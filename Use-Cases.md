@@ -132,7 +132,7 @@
 | Item | Description |
 | --- | --- |
 | Use Case Name | Add New Habit Event|
-| Participating Actors | User |
+| Participating Actors | Participant |
 | Goal | Participant adds a new habit event |
 | Trigger | Participant clicks "add" button in habit history |
 | Precondition | Participant is in habit history screen |
@@ -146,7 +146,7 @@
 | Item | Description |
 | --- | --- |
 | Use Case Name | View Habit Event  |
-| Participating Actors | User |
+| Participating Actors | Participant |
 | Goal | View the details of a habit event |
 | Trigger | From habit history or following screen, user clicks on a habit |
 | Precondition | User wants to view the details of a habit |
@@ -160,7 +160,7 @@
 | Item | Description |
 | --- | --- |
 | Use Case Name | Edit Habit Event  |
-| Participating Actors | User |
+| Participating Actors | Participant |
 | Goal | Edit the details of a habit event |
 | Trigger | From habit history or following screen, user clicks on a habit, and selects edit |
 | Precondition | User wants to edit the details of a habit |
@@ -174,7 +174,7 @@
 | Item | Description |
 | --- | --- |
 | Use Case Name | Delete Habit Event  |
-| Participating Actors | User |
+| Participating Actors | Participant |
 | Goal | Delete a habit event |
 | Trigger | From habit history, user clicks on a habit event, and selects delete |
 | Precondition | User wants to delete a habit event |
@@ -210,7 +210,7 @@
 | Item | Description |
 | --- | --- |
 | Use Case Name | View my habit history |
-| Participating Actors | participant    |
+| Participating Actors | Participant    |
 | Goal | Participant view the habit history as a list sorted in reverse chronological order |
 | Trigger | Participant clicks the HABIT HISTORY button in the main menu |
 | Precondition | Participant is log in and want to view the habit history |
@@ -224,7 +224,7 @@
 | Item | Description |
 | --- | --- |
 | Use Case Name | Filter my habit history list |
-| Participating Actors | participant    |
+| Participating Actors | Participant    |
 | Goal | Participant view only a particular type of habit |
 | Trigger | Participant clicks the FILTER button in the my habit history page |
 | Precondition | There are some habit histories in the list  |
@@ -238,7 +238,7 @@
 | Item | Description |
 | --- | --- |
 | Use Case Name | Search for habit event |
-| Participating Actors | participant    |
+| Participating Actors | Participant  |
 | Goal | Filter the habit history list to show only habit events whose comment text contains a given word |
 | Trigger | Participant types a keyword and click on SEARCH FOR HABIT EVENT button |
 | Precondition | There are some habit histories in the list and participant wants to view the habit history list whose comment text contains a given word. |
@@ -293,7 +293,7 @@ As a participant, I want to optionally attach my current location to a habit eve
 | Item | Description |
 | --- | --- |
 | Use Case Name | attachLocation|
-| Participating Actors | user|
+| Participating Actors | Participant|
 | Goal | user attach the location when post habit event |
 | Trigger | user choose the attach location option|
 | Precondition | user choose the checkbox that attach the location,and user know where he/she is |
@@ -313,7 +313,7 @@ As a participant, I want to see a map of the recent habit events (that have loca
 | Item | Description |
 | --- | --- |
 | Use Case Name | showEventOnMap |
-| Participating Actors | user |
+| Participating Actors | Participant |
 | Goal | display the habit events(has location) user wanted on the map |
 | Trigger | user choose the show “filtered habit” option/"recent habit" on the map UI |
 | Precondition | User knows what he/she wants to be shown and he is at the map screen|
@@ -329,7 +329,7 @@ As a participant, I want to highlight habit events of mine or by participants I 
 | Item | Description |
 | --- | --- |
 | Use Case Name | highlightEvent |
-| Participating Actors | user |
+| Participating Actors | Participant |
 | Goal | highlight the event user wanted on the map |
 | Trigger | user choose the "highlight event" on the map UI |
 | Precondition | User or participants he is following has some habit event within 5 km and he is at the map screen|
