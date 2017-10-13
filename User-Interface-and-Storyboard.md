@@ -5,7 +5,7 @@
 * [Habit History Mockup](#habit-history-mockup)
 * [Habit Event Detail Mockup](#habit-event-detail-mockup)
 * [Map Mockup](#map-mockup)
-* [Add New/Edit Habit]
+* [Add New/Edit Habit Mockup]
 
 ## [Storyboard](#storyboard-1)
 
@@ -27,5 +27,8 @@
 
 ### Map Mockup
 ![](https://github.com/CMPUT301F17T19/Echoes/blob/master/modified_UI_MOCKUP/map_mockup.png)
+
+### Add New/Edit Habit Mockup
+![](https://github.com/CMPUT301F17T19/Echoes/blob/master/modified_UI_MOCKUP/add_or_edit_habit_mockup.png)
 
 ## Storyboard
