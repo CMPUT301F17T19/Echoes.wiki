@@ -1,10 +1,22 @@
 User Interface storyboard
 ## [User Interface Mockups](#user-interface-mockups-1)
+* [Login Mockup](#login-mockup)
+* [Main Menu Mockup](#main-menu-mockup)
+* [My Habits Mockup](#my-habits-mockup)
 * [Habit History Mockup](#habit-history-mockup)
 * [Habit Event Detail Mockup](#habit-event-detail-mockup)
 * [Map Mockup](#map-mockup)
 
 ## User Interface Mockups
+### Login Mockup
+![](https://github.com/CMPUT301F17T19/Echoes/blob/master/modified_UI_MOCKUP/login_mockup.png)
+
+### Main Menu Mockup
+![](https://github.com/CMPUT301F17T19/Echoes/blob/master/modified_UI_MOCKUP/main_menu_mockup.png)
+
+### My Habits Mockup
+![](https://github.com/CMPUT301F17T19/Echoes/blob/master/modified_UI_MOCKUP/my_habits_mockup.png)
+
 ### Habit History Mockup
 ![](https://github.com/CMPUT301F17T19/Echoes/blob/master/modified_UI_MOCKUP/habit_history_mockup.png)
 
