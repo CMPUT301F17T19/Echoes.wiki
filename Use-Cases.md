@@ -106,9 +106,9 @@
 | Exceptions | 2. Participant has no habit. <br/>2.1 System displays an empty My Habit list. |
 | Related User Stories | <ul><li> US 01.08.01: As a participant, I want for each habit type, a visual and statistical habit status indicator to show how closely I am following its plan.</li></ul> |
 
-# Habit Events
+## Habit Events
 
-## Add Habit Event
+### Add Habit Event
 
 | Item | Description |
 | --- | --- |
@@ -122,7 +122,7 @@
 | Exceptions |1.0 the attached image is larger than 65536 bytes |
 | Related User Stories | <ul><li>US 02.01.01 As a participant, I want to add a habit event to my habit history when I have done a habit as planned.<br/></li><li> US 02.02.01 As a participant, I want a habit event to have an optional comment of no more than 20 characters.<br/></li><li> US 02.03.01 As a participant, I want a habit event to have an optional photograph to record what happened.</li><li>US 02.07.01 As a system administrator, I want the storage for each photographic image to be under 65536 bytes.<br/></li></ul>|
 
-## View Habit Event
+### View Habit Event
 
 | Item | Description |
 | --- | --- |
@@ -136,7 +136,7 @@
 | Exceptions | </br> |
 | Related User Stories | US 02.04.01 As a participant, I want to view a given habit event and all its available details. |
 
-## Edit Habit Event
+### Edit Habit Event
 
 | Item | Description |
 | --- | --- |
@@ -150,7 +150,7 @@
 | Exceptions | </br> |
 | Related User Stories | US 02.05.01 As a participant, I want to edit the details of a habit event of mine. |
 
-## Delete Habit Event
+### Delete Habit Event
 
 | Item | Description |
 | --- | --- |
