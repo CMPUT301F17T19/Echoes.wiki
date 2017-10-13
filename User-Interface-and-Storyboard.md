@@ -2,6 +2,7 @@ User Interface storyboard
 ## [User Interface Mockups](#user-interface-mockups-1)
 * [Habit History Mockup](#habit-history-mockup)
 * [Habit Event Detail Mockup](#habit-event-detail-mockup)
+* [Map Mockup](#map-mockup)
 
 ## User Interface Mockups
 ### Habit History Mockup
