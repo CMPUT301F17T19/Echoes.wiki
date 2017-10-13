@@ -119,7 +119,7 @@
 | Precondition | Participant is in habit history screen |
 | Postcondition | On success, a new habit event appears in habit history |
 | Basic Flow |  |
-| Exceptions |1.0 the attached image is larger than 65536 bytes |
+| Exceptions |1.0 the attached image is larger than 65536 bytes <br/>1.1 the system refuses the image and the user may upload a new image <br/>2.0 the comment on the habit event is more than 20 characters long<br/>2.1 the app refuses to create the habit event until the comment is an appropriate length.|
 | Related User Stories | <ul><li>US 02.01.01 As a participant, I want to add a habit event to my habit history when I have done a habit as planned.<br/></li><li> US 02.02.01 As a participant, I want a habit event to have an optional comment of no more than 20 characters.<br/></li><li> US 02.03.01 As a participant, I want a habit event to have an optional photograph to record what happened.</li><li>US 02.07.01 As a system administrator, I want the storage for each photographic image to be under 65536 bytes.<br/></li></ul>|
 
 ### View Habit Event
