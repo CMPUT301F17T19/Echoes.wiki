@@ -12,7 +12,7 @@
 * [UC 2.04 Delete Habit Event](#uc-204-delete-habit-event)
 
 ## [Profile](#profile-1)
-* [UC 03.01 User Profile](#uc-0301-user-profile)
+* [UC 03.01 User Profile](#uc-030101-user-profile)
 ## [Habit History](#habit-history-1)
 * [UC 04.01.01 View my habit history](#uc-040101-view-my-habit-history)
 * [UC 04.02.01 Filter my habit history list](#uc-040201-filter-my-habit-history-list)
@@ -176,7 +176,7 @@
 
 ## Profile
 
-* US 03.01.01
+### UC 03.01.01 User Profile 
 
 | Item | Description |
 | --- | --- |
