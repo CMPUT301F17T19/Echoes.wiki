@@ -23,6 +23,7 @@
 ## [Habit Following and Sharing](#habit-following-and-sharing-1)
 * [UC 05.01.01 Request to Follow](#uc-050101-request-to-follow)
 * [UC 05.02.01 Granted Follow](#uc-050201-granted-follow)
+* [UC 05.03.01 Following Status ](#uc-050301-Following-Status)
 
 
 ## [Geolocation and Maps](#geolocation-and-maps-1)
