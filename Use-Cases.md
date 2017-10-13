@@ -176,8 +176,7 @@
 
 ## Profile
 * US 03.01.01
-As a participant, I want to be uniquely identifiable.
-### UC 03.01 User Profile
+
 | Item | Description |
 | --- | --- |
 | Use Case Name | Profile |
