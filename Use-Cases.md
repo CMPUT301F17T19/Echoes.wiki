@@ -21,8 +21,8 @@
 * [UC 04.03.01 Search for habit event](#uc-040301-search-for-habit-event)
 
 ## [Habit Following and Sharing](#habit-following-and-sharing-1)
-* [US 05.01.01 Request to Follow](#us-050101-request-to-follow)
-* [US 05.02.01 Granted Follow](#us-050201-granted-follow)
+* [US 05.01.01 Request to Follow](#uc-050101-request-to-follow)
+* [US 05.02.01 Granted Follow](#uc-050201-granted-follow)
 
 
 ## [Geolocation and Maps](#geolocation-and-maps-1)
@@ -264,6 +264,7 @@
 
 
 ### UC 05.02.01 Granted Follow
+
 
 | Item | Description |
 | --- | --- |
