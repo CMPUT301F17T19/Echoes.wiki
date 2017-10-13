@@ -240,6 +240,19 @@ As a participant, I want to be uniquely identifiable.
 * US 05.01.01
 As a participant, I want to ask another participant to follow the statuses of all their habits, and follow for each of their habits, its most recent event.
 
+| Item | Description |
+| --- | --- |
+| Use Case Name | Request for following |
+| Participating Actors | Participant |
+| Goal | Allow one user to send request for following another user |
+| Trigger | Click send follow request |
+| Precondition | attempt to follow another user |
+| Postcondition | request sent to the user that ones wants to follow |
+| Basic Flow | 1.User enters a (name/ID) of the another user that he/she wants to follow in the search bar and hit search <br/>2.The system will look up all the corresponding/possible user profile results by using the input ID/Name and display as a list under the search bar <br/>3.User finds the the one that he/she wants to follow and then hit the send follow request button beside the user profile <br/>4.The system will respond by sending a request notification to that user and pending for confirmation |
+| Exceptions | 1.Check if the input user name/ID is existed/valid in the user database <br/>2.Display No Result/Invalid user name or ID |
+| Related User Stories | US 05.01.01 |
+
+
 * US 05.02.01
 As a participant, I want to grant another participant permission to follow the statuses of all my habits, and follow for each of my habits, its most recent event.
 
