@@ -133,7 +133,7 @@
 | Trigger | From habit history or following screen, user clicks on a habit |
 | Precondition | User wants to view the details of a habit |
 | Postcondition | User is presented details of the habit event |
-| Basic Flow | Content Cell |
+| Basic Flow | 1. from habit history screen, the user clicks on a habit event</br>2. the app displays information about the habit event to the user |
 | Exceptions | </br> |
 | Related User Stories | US 02.04.01 As a participant, I want to view a given habit event and all its available details. |
 
