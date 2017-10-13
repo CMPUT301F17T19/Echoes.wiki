@@ -17,6 +17,11 @@
       * Default Habit that can have both a location and photo attached to them, these can by public and shared
 
 ## Useful References / Competitive Products
+   1. Todoist
+   2. Snapchat (Map that shows where snaps were taken)
+   3. Wunderlist
+   4. Trello
+   
 
 
 
