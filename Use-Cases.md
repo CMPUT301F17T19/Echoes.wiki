@@ -5,6 +5,7 @@
 * [UC 01.04 Delete A Habit](#uc-0104-delete-a-habit)
 * [UC 01.05 ToDoList For Today](#uc-0105-todolist-for-today)
 * [UC 01.06 View My Habits List](#uc-0106-view-my-habits-list)
+
 ## [Habit Events](#habit-events-1)
 * [UC 2.01 Add New Habit Event](#uc-201-add-habit-event)
 * [UC 2.02 View Habit Event](#uc-202-view-habit-event)
@@ -12,14 +13,21 @@
 * [UC 2.04 Delete Habit Event](#uc-204-delete-habit-event)
 
 ## [Profile](#profile-1)
-* [UC 03.01 User Profile](#uc-030101-user-profile)
+* [UC 03.01.01 User Profile](#uc-030101-user-profile)
+
 ## [Habit History](#habit-history-1)
 * [UC 04.01.01 View my habit history](#uc-040101-view-my-habit-history)
 * [UC 04.02.01 Filter my habit history list](#uc-040201-filter-my-habit-history-list)
 * [UC 04.03.01 Search for habit event](#uc-040301-search-for-habit-event)
+
 ## [Habit Following and Sharing](#habit-following-and-sharing-1)
+* [US 05.01.01 Request to Follow](#us-050101-request-to-follow)
+* [US 05.02.01 Granted Follow](#us-050201-granted-follow)
+
+
 ## [Geolocation and Maps](#geolocation-and-maps-1)
 * [US 06.01.01 attach location](#us-060101-attach-location)
+
 ## [Offline Behaviour](#offline-behaviour-1)
 * [UC 07.01 Offline Behavior](#uc-0701-offline-behaviour)
 
@@ -237,9 +245,10 @@
 | Related User Stories | Content Cell |
 
 
+
 ## Habit Following and Sharing
-* US 05.01.01
-As a participant, I want to ask another participant to follow the statuses of all their habits, and follow for each of their habits, its most recent event.
+
+### UC 05.01.01 Request to Follow
 
 | Item | Description |
 | --- | --- |
@@ -250,12 +259,11 @@ As a participant, I want to ask another participant to follow the statuses of al
 | Precondition | attempt to follow another user |
 | Postcondition | request sent to the user that ones wants to follow |
 | Basic Flow | 1.User enters a (name/ID) of the another user that he/she wants to follow in the search bar and hit search <br/>2.The system will look up all the corresponding/possible user profile results by using the input ID/Name and display as a list under the search bar <br/>3.User finds the the one that he/she wants to follow and then hit the send follow request button beside the user profile <br/>4.The system will respond by sending a request notification to that user and pending for confirmation |
-| Exceptions | 1.Check if the input user name/ID is existed/valid in the user database <br/>2.Display No Result/Invalid user name or ID |
+| Exceptions | 1.Check if the input user name/ID is existed/valid in the user database <br/>2.Display No Result/Invalid user name or ID <br/>3.If the input user name/ID is already in the following list, then the follow button should be disable|
 | Related User Stories | US 05.01.01 |
 
 
-* US 05.02.01
-As a participant, I want to grant another participant permission to follow the statuses of all my habits, and follow for each of my habits, its most recent event.
+### UC 05.02.01 Granted Follow
 
 | Item | Description |
 | --- | --- |
@@ -266,7 +274,7 @@ As a participant, I want to grant another participant permission to follow the s
 | Precondition | User wants to give permission to another user to follow his/her habit events  |
 | Postcondition | System will then set views and notification permission to the user who sent the request  |
 | Basic Flow | 1.User hit the confirm/accept button <br/>2.System will respond by setting notifications when the following user has any new habit activities and permission to view all following users habit informations <br/>3.Add and update the user who sent the follow request as follower in the user who accepted the request <br/>4.Add and update the user who accepted the request as following in the user who sent the follow request   |
-| Exceptions | Content Cell |
+| Exceptions |  |
 | Related User Stories | US 05.02.01 |
 
 * US 05.03.01
