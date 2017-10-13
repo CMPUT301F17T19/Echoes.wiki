@@ -1,5 +1,5 @@
-##                 *Welcome to the Echoes wiki!*
+#                 *Welcome to the Echoes wiki!*
 
-What is Echoes?
+##  What is Echoes?
 
 Our purpose 
