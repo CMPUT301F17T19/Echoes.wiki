@@ -7,6 +7,7 @@
 * [UC 01.06 View My Habits List](#uc-0106-view-my-habits-list)
 ## [Habit Events](#habit-events-1)
 ## [Profile](#profile-1)
+* [UC 03.01 User Profile](#uc-0301-user-profile)
 ## [Habit History](#habit-history-1)
 * [UC 04.01.01 View my habit history](#uc-040101-view-my-habit-history)
 * [UC 04.02.01 Filter my habit history list](#uc-040201-filter-my-habit-history-list)
@@ -169,7 +170,7 @@
 ## Profile
 * US 03.01.01
 As a participant, I want to be uniquely identifiable.
-
+### uc 0301 user profile
 | Item | Description |
 | --- | --- |
 | Use Case Name | Profile |
