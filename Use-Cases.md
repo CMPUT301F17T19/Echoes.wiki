@@ -280,9 +280,20 @@
 | Exceptions |  |
 | Related User Stories | US 05.02.01 |
 
-* US 05.03.01
-As a participant, I want to view as a list the habit statuses of the participants I am granted to follow, ordered by participant identifier then habit title.
+### UC 05.03.01 Following Status
 
+
+| Item | Description |
+| --- | --- |
+| Use Case Name | Following Status |
+| Participating Actors | Participant |
+| Goal | List views of the users that granted follow |
+| Trigger | Click the Followings |
+| Precondition | Attempt to view followings habit status and events |
+| Postcondition | List views of following user habit status and events display on the screen |
+| Basic Flow | 1.Click the Following <br/>2.System will create a list views of the following user habit status and events <br/>3.User can view details by scrolling the screen |
+| Exceptions |  |
+| Related User Stories | US 05.03.01 |
 
 
 ## Geolocation and Maps
