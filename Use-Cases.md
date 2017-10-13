@@ -256,6 +256,18 @@ As a participant, I want to ask another participant to follow the statuses of al
 * US 05.02.01
 As a participant, I want to grant another participant permission to follow the statuses of all my habits, and follow for each of my habits, its most recent event.
 
+| Item | Description |
+| --- | --- |
+| Use Case Name | Confirming/Accepting Follow Request |
+| Participating Actors | Participant |
+| Goal | Allow users to confirm/accept a follow request sent by another user |
+| Trigger | Click the confirm/accept button |
+| Precondition | User wants to give permission to another user to follow his/her habit events  |
+| Postcondition | System will then set views and notification permission to the user who sent the request  |
+| Basic Flow | 1.User hit the confirm/accept button <br/>2.System will respond by setting notifications when the following user has any new habit activities and permission to view all following users habit informations <br/>3.Add and update the user who sent the follow request as follower in the user who accepted the request <br/>4.Add and update the user who accepted the request as following in the user who sent the follow request   |
+| Exceptions | Content Cell |
+| Related User Stories | US 05.02.01 |
+
 * US 05.03.01
 As a participant, I want to view as a list the habit statuses of the participants I am granted to follow, ordered by participant identifier then habit title.
 
