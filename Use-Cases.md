@@ -109,7 +109,7 @@
 
 ## Habit Events
 
-### Add Habit Event
+### UC 2.01 Add Habit Event
 
 | Item | Description |
 | --- | --- |
@@ -123,7 +123,7 @@
 | Exceptions |3.0 the attached image is larger than 65536 bytes <br/>3.1 the system refuses the image and the user may upload a new image <br/>4.0 the comment on the habit event is more than 20 characters long<br/>4.1 the app refuses to create the habit event until the comment is an appropriate length.|
 | Related User Stories | <ul><li>US 02.01.01 As a participant, I want to add a habit event to my habit history when I have done a habit as planned.<br/></li><li> US 02.02.01 As a participant, I want a habit event to have an optional comment of no more than 20 characters.<br/></li><li> US 02.03.01 As a participant, I want a habit event to have an optional photograph to record what happened.</li><li>US 02.07.01 As a system administrator, I want the storage for each photographic image to be under 65536 bytes.<br/></li></ul>|
 
-### View Habit Event
+### UC 2.02 View Habit Event
 
 | Item | Description |
 | --- | --- |
@@ -137,7 +137,7 @@
 | Exceptions | </br> |
 | Related User Stories | US 02.04.01 As a participant, I want to view a given habit event and all its available details. |
 
-### Edit Habit Event
+### UC 2.03 Edit Habit Event
 
 | Item | Description |
 | --- | --- |
@@ -151,7 +151,7 @@
 | Exceptions | </br> |
 | Related User Stories | US 02.05.01 As a participant, I want to edit the details of a habit event of mine. |
 
-### Delete Habit Event
+### UC 2.04 Delete Habit Event
 
 | Item | Description |
 | --- | --- |
