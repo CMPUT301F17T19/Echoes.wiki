@@ -28,6 +28,7 @@
 ## [Geolocation and Maps](#geolocation-and-maps-1)
 * [UC 06.01.01 attach location](#us-060101-attach-location)
 * [UC 06.02.01 show event on map](#us-060101-show-event-on-map)
+* [UC 06.04.01 highlight event](#uc-060401-highlight-event)
 
 ## [Offline Behaviour](#offline-behaviour-1)
 * [UC 07.01 Offline Behavior](#uc-0701-offline-behaviour)
@@ -322,7 +323,7 @@ As a participant, I want to see a map of the recent habit events (that have loca
 | Related User Stories | US 06.02.01, US 06.03.01 |
 
 
-* US 06.04.01
+### US 06.04.01 highlight event
 As a participant, I want to highlight habit events of mine or by participants I am following that are within 5 km of my current location.
 
 | Item | Description |
