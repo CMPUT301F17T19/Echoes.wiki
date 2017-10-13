@@ -120,8 +120,17 @@
 | Exceptions |1.0 the attached image is larger than 65536 bytes |
 | Related User Stories | <ul><li>US 02.01.01 As a participant, I want to add a habit event to my habit history when I have done a habit as planned.<br/></li><li> US 02.02.01 As a participant, I want a habit event to have an optional comment of no more than 20 characters.<br/></li><li> US 02.03.01 As a participant, I want a habit event to have an optional photograph to record what happened.</li><li>US 02.07.01 As a system administrator, I want the storage for each photographic image to be under 65536 bytes.<br/></li></ul>|
 
-* US 02.04.01
-As a participant, I want to view a given habit event and all its available details.
+| Item | Description |
+| --- | --- |
+| Use Case Name | View Habit Event  |
+| Participating Actors | User |
+| Goal | View the details of a habit event |
+| Trigger | From habit history or following screen, user clicks on a habit |
+| Precondition | User wants to view the details of a habit |
+| Postcondition | User is presented details of the habit event |
+| Basic Flow | Content Cell |
+| Exceptions | </br> |
+| Related User Stories | US 02.04.01 As a participant, I want to view a given habit event and all its available details. |
 
 * US 02.05.01
 As a participant, I want to edit the details of a habit event of mine.
