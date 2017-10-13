@@ -20,6 +20,7 @@
 ## [Habit Following and Sharing](#habit-following-and-sharing-1)
 ## [Geolocation and Maps](#geolocation-and-maps-1)
 ## [Offline Behaviour](#offline-behaviour-1)
+* [UC 07.01 Offline Behavior](#uc-0701-offline-behaviour)
 
 ## Habits
 | Item | Description |
@@ -302,6 +303,7 @@ As a participant, I want to highlight habit events of mine or by participants I 
 
 ## Offline Behaviour
 
+### UC 07.01 Offline Behaviour
 | Item | Description |
 | --- | --- |
 | Use Case Name | Offline Behaviour |
