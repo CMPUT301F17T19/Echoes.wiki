@@ -6,6 +6,11 @@
 * [UC 01.05 ToDoList For Today](#uc-0105-todolist-for-today)
 * [UC 01.06 View My Habits List](#uc-0106-view-my-habits-list)
 ## [Habit Events](#habit-events-1)
+* [UC 02.01 Add New Habit Event](#uc-0201-add-new-habit-event)
+* [UC 02.02 View Habit Event](#uc-0202-view-habit-event)
+* [UC 02.03 Edit Habit Event](#uc-0203-edit-habit-event)
+* [UC 02.04 Delete Habit Event](#uc-0204-delete-habit-event)
+
 ## [Profile](#profile-1)
 * [UC 03.01 User Profile](#uc-0301-user-profile)
 ## [Habit History](#habit-history-1)
