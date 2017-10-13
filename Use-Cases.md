@@ -132,8 +132,17 @@
 | Exceptions | </br> |
 | Related User Stories | US 02.04.01 As a participant, I want to view a given habit event and all its available details. |
 
-* US 02.05.01
-As a participant, I want to edit the details of a habit event of mine.
+| Item | Description |
+| --- | --- |
+| Use Case Name | Edit Habit Event  |
+| Participating Actors | User |
+| Goal | Edit the details of a habit event |
+| Trigger | From habit history or following screen, user clicks on a habit, and selects edit |
+| Precondition | User wants to edit the details of a habit |
+| Postcondition | User has updated the details of the chosen habit event |
+| Basic Flow | Content Cell |
+| Exceptions | </br> |
+| Related User Stories | US 02.05.01 As a participant, I want to edit the details of a habit event of mine. |
 
 * US 02.06.01
 As a participant, I want to delete a habit event of mine.
