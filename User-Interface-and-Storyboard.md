@@ -7,6 +7,7 @@
 * [Map Mockup](#map-mockup)
 * [Habit Details Mockup](#habit-details-mockup)
 * [Today TODO List Mockup](#today-todo-list-mockup)
+* [Following Request Mockup]()
 
 ## [Storyboard](#storyboard-1)
 
@@ -34,6 +35,9 @@
 
 ### Today TODO List Mockup
 ![](https://github.com/CMPUT301F17T19/Echoes/blob/master/modified_UI_MOCKUP/to_do_list_mockup.png)
+
+### Following Request Mockup
+![](https://github.com/CMPUT301F17T19/Echoes/blob/master/modified_UI_MOCKUP/following_request.png)
 
 ## Storyboard
 ![](https://github.com/CMPUT301F17T19/Echoes/blob/master/modified_UI_MOCKUP/storyboard.png)
