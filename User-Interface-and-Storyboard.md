@@ -28,7 +28,7 @@
 ### Map Mockup
 ![](https://github.com/CMPUT301F17T19/Echoes/blob/master/modified_UI_MOCKUP/map_mockup.png)
 
-### Add New/Edit Habit Mockup
+### Habit Details Mockup
 ![](https://github.com/CMPUT301F17T19/Echoes/blob/master/modified_UI_MOCKUP/add_or_edit_habit_mockup.png)
 
 ## Storyboard
