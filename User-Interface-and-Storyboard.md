@@ -8,6 +8,7 @@
 * [Habit Details Mockup](#habit-details-mockup)
 * [Today TODO List Mockup](#today-todo-list-mockup)
 * [Following Request Mockup](#following-request-mockup)
+* [Search User Mockup](#)
 
 ## [Storyboard](#storyboard-1)
 
@@ -38,6 +39,9 @@
 
 ### Following Request Mockup
 ![](https://github.com/CMPUT301F17T19/Echoes/blob/master/modified_UI_MOCKUP/following_request.png)
+
+### Search User Mockup
+![](https://github.com/CMPUT301F17T19/Echoes/blob/master/modified_UI_MOCKUP/SearchUsers-mockup.png)
 
 ## Storyboard
 ![](https://github.com/CMPUT301F17T19/Echoes/blob/master/modified_UI_MOCKUP/storyboard.png)
