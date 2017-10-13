@@ -26,9 +26,9 @@
 
 
 ## [Geolocation and Maps](#geolocation-and-maps-1)
-* [UC 06.01.01 Attach Location](#us-060101-attach-location)
-* [UC 06.02.01 Show Event on Map](#us-060101-show-event-on-map)
-* [UC 06.04.01 Highlight Event](#us-060401-highlight-event)
+* [UC 06.01.01 Attach Location](#uc-060101-attach-location)
+* [UC 06.02.01 Show Event on Map](#uc-060101-show-event-on-map)
+* [UC 06.04.01 Highlight Event](#uc-060401-highlight-event)
 
 ## [Offline Behaviour](#offline-behaviour-1)
 * [UC 07.01 Offline Behavior](#uc-0701-offline-behaviour)
