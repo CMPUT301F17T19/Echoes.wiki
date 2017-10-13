@@ -66,19 +66,69 @@ The major use cases that should be implemented for project part 4 are as follows
         
    #### Oct 16<sup>th</sup> - 20<sup>th</sup>
 
+       * Implement TA feedback into items from Project Part 2
+       * Document object-oriented analysis
+       * Create UML class diagrams
+       * Start creating classes and activities to meet Project Part 4 standards
+       * Write unit tests for model classes
+       * Check that requirements for Project Part 3 are in the Echoes' GitHub repo and wiki
+       * Project Part 3 finalized
+
    #### Oct 23<sup>rd</sup> - 27<sup>th</sup>
        External Milestone Due: Project Part 3
 
+       * Project Part 3 polished and submitted
+       * 50% Classes and activities to meet Project Part 4 standards complete
+       * Ensure completed classes and activities are fully documented
+       * Update test cases and UML class diagrams to maintain parity with completed classes 
+
    #### Oct 30<sup>th</sup> - Nov 3<sup>rd</sup>
 
+       * Implement TA feedback into items from Project Part 3
+       * 75% classes and activities to meet Project Part 4 standards complete
+       * Ensure completed classes and activities are fully documented
+       * Update test cases and UML class diagrams to maintain parity with completed classes 
+
    #### Nov 6<sup>th</sup> - 10<sup>th</sup>
+
+       * 100% Classes and activities to meet Project Part 4 standards complete
+       * Ensure completed classes and activities are fully documented
+       * Update test cases and UML class diagrams to maintain parity with completed classes 
+       * Ensure that code base is synchronized to test cases and UML documentation
+       * Make sure all software reuse is properly documented
+       * Give credit to original developers and obtain approval for use of third party libraries
+       * Check that requirements for Project Part 4 are in the Echoes' GitHub repo and wiki
+       * Project Part 4 finalized
 
    #### Nov 13<sup>th</sup> - 17<sup>th</sup>
        External Milestone Due: Project Part 4
 
+       * Project Part 4 demoed
+       * 50% Classes and activities to meet Project Part 5 standards complete
+       * Ensure completed classes and activities are fully documented
+       * Update test cases and UML class diagrams to maintain parity with completed classes 
+
    #### Nov 20<sup>th</sup> - 24<sup>th</sup>
+
+       * Implement TA feedback into items from Project Part 4
+       * 75% Classes and activities to meet Project Part 5 standards complete
+       * Ensure completed classes and activities are fully documented
+       * Update test cases and UML class diagrams to maintain parity with completed classes 
+       * Plan live presentation
+       * Start working on demo video
 
    #### Nov 27<sup>th</sup> - Dec 1<sup>st</sup>
 
+       * 100% Classes and activities to meet Project Part 5 standards complete
+       * Ensure completed classes and activities are fully documented
+       * Finalize demo video
+       * Update test cases and UML class diagrams to maintain parity with completed classes
+       * Make sure all software reuse is properly documented
+       * Give credit to original developers and obtain approval for use of third party libraries
+       * Check that requirements for Project Part 5 are in the Echoes' GitHub repo and wiki
+       * Project Part 5 finalized
+
    #### Dec 4<sup>th</sup>
        External Milestone Due: Project Part 5
+
+       * Project Part 5 demoed
