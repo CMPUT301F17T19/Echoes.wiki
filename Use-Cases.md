@@ -301,8 +301,18 @@ As a participant, I want to highlight habit events of mine or by participants I 
 
 
 ## Offline Behaviour
-* US 07.01.01
-As a participant, I want to add, edit, or delete a habit event while offline, and have any of these changes synchronized once I get connectivity.
+
+| Item | Description |
+| --- | --- |
+| Use Case Name | Offline Behaviour |
+| Participating Actors | Participant |
+| Goal | Add, edit, and delete habits while offline.<br/> Synchronize changes when a connection is established. |
+| Trigger | Participant attempts to use app while not having an internet connection |
+| Precondition | The phone does not have an internet connection |
+| Postcondition | The phone gains an internet connection and changes are synchronized |
+| Basic Flow | 1. Participant uses app while not having an internet connection.<br/>2. Participant clicks Add Button in MY HABITS page.<br/>3. See UC 01.01 Add New Habit<br/>4. Participant clicks a habit item in MY HABITS page.<br/>5. See UC 01.03 Edit A Habit<br/>6. Participant clicks the delete button next to the habit item in MY HABITS page.<br/>7. See UC 01.04 Delete A Habit<br/>8. Participant gains an internet connection, all changes are synchronized  |
+| Exceptions | If the participant attempts to use features that are not allowed without an internet connection they will be prompted to connect to the internet and try again |
+| Related User Stories | <ul><li>US 01.01.01 As a participant, I want to add a new type of habit, giving it a brief title, reason, and date to start</li></ul><ul><li>US 01.03.01 As a participant, I want to view a given habit and its details./li></ul><ul><li>US 01.04.01 As a participant, I want to edit the details of a habit of mine.</li></ul> |
 
 
 
