@@ -19,7 +19,7 @@
    ### Project Part 5:
 TBD
 
-## External Milestones
+## External Milestones - Project Parts
    #### Project Part 0: Submit Team
        Due: Friday, 29 September 2017, 4:00 PM
 
