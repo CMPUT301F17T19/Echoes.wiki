@@ -36,3 +36,4 @@
 ![](https://github.com/CMPUT301F17T19/Echoes/blob/master/modified_UI_MOCKUP/to_do_list_mockup.png)
 
 ## Storyboard
+![](https://github.com/CMPUT301F17T19/Echoes/blob/master/modified_UI_MOCKUP/storyboard.png)
