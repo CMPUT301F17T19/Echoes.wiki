@@ -6,6 +6,7 @@
 * [Habit Event Detail Mockup](#habit-event-detail-mockup)
 * [Map Mockup](#map-mockup)
 * [Habit Details Mockup](#habit-details-mockup)
+* [Today TODO List Mockup]()
 
 ## [Storyboard](#storyboard-1)
 
@@ -31,4 +32,6 @@
 ### Habit Details Mockup
 ![](https://github.com/CMPUT301F17T19/Echoes/blob/master/modified_UI_MOCKUP/add_or_edit_habit_mockup.png)
 
+### Today TODO List Mockup
+![](https://github.com/CMPUT301F17T19/Echoes/blob/master/modified_UI_MOCKUP/to_do_list_mockup.png)
 ## Storyboard
