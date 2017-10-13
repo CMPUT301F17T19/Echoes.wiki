@@ -147,7 +147,7 @@
 | Trigger | From habit history or following screen, user clicks on a habit, and selects edit |
 | Precondition | User wants to edit the details of a habit |
 | Postcondition | User has updated the details of the chosen habit event |
-| Basic Flow | Content Cell |
+| Basic Flow | 1. from the Habit History screen, the user clicks on a habit event<br/>2. the app displays information about that habit event<br/>3. the user clicks "edit"<br/>4. the user is prompted to enter new information for that habit event<br/>5. the user enters the desired information<br/>6. the user clicks "confirm"<br/>7. habit event information is updated in the habit history screen |
 | Exceptions | </br> |
 | Related User Stories | US 02.05.01 As a participant, I want to edit the details of a habit event of mine. |
 
