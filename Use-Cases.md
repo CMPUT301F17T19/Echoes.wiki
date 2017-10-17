@@ -1,4 +1,3 @@
-$G_{t:t+n} \approx R_{t+1} + \gamma R_{t+2} + \dots + \gamma ^{n-1} R_{t+n} + \gamma^n V{t+n-1}(S_{t+n}) \tag{7.1}$
 
 ## [Habits](#habits-1)
 * [UC 01.01 Add New Habit](#uc-0101-add-new-habit)
