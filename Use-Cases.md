@@ -12,6 +12,7 @@
 * [UC 2.02 View Habit Event](#uc-202-view-habit-event)
 * [UC 2.03 Edit Habit Event](#uc-203-edit-habit-event)
 * [UC 2.04 Delete Habit Event](#uc-204-delete-habit-event)
+* [UC 2.05 Change Photo Size Constraint](#uc-205-change-photo-size-constraint)
 
 ## [Profile](#profile-1)
 * [UC 03.01.01 User Profile](#uc-030101-user-profile)
