@@ -184,6 +184,19 @@
 | Exceptions | </br> |
 | Related User Stories | US 02.06.01 As a participant, I want to delete a habit event of mine. |
 
+### UC 2.05 Change Photo Size Constraint
+
+| Item | Description |
+| --- | --- |
+| Use Case Name | Change Photo Size Constraint  |
+| Participating Actors | System Administrator |
+| Goal | Change the constraint of uploaded photo's size |
+| Trigger | From habit event detail screen, the system administrator edits the photo size constraint |
+| Precondition | System administrator wants to change the constraint of uploaded photo's size |
+| Postcondition | System administrator changes the constraint of uploaded photo's size |
+| Basic Flow | 1. from habit event detail screen, the system administrator changes the number of photo size constraint and click save button<br/>2. The system saves the new size constraint for the uploaded photo |
+| Exceptions | </br> |
+| Related User Stories | US 02.07.01 As a system administrator, I want the storage for each photographic image to be under 65536 bytes. |
 
 
 ## Profile
