@@ -7,6 +7,7 @@
 * UC 01.04 Delete A Habit
 * UC 01.05 ToDoList For Today
 * UC 01.06 View My Habits List
+
 ### Habit Events
 * UC 2.01 Add New Habit Event
 * UC 2.02 View Habit Event
@@ -16,8 +17,25 @@
 ### Profile
 * UC 03.01 User Profile
 
+### Habit History
+* UC 04.01.01 View my habit history
+* UC 04.02.01 Filter my habit history list
+* UC 04.03.01 Search for habit event
+
    ### Project Part 5:
-TBD
+### Habit Following and Sharing
+* UC 05.01.01 Request to Follow
+* UC 05.02.01 Grant Permission to Follow
+* UC 05.03.01 Following Status
+
+
+### Geolocation and Maps
+* UC 06.01.01 Attach Location
+* UC 06.02.01 Show Event on Map
+* UC 06.04.01 Highlight Event
+
+### Offline Behaviour
+* UC 07.01 Offline Behavior
 
 ## External Milestones - Project Parts
    #### Project Part 0: Submit Team
