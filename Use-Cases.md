@@ -206,6 +206,34 @@
 
 | Item | Description |
 | --- | --- |
+| Use Case Name | Login |
+| Participating Actors | Administrator and Participant |
+| Goal | Log in |
+| Trigger | Click log in button |
+| Precondition | want to log in |
+| Postcondition | log into the app |
+| Basic Flow | 1. Participant provides/enters the correct username that is exited in the database.<br/>2.Click Log in button.<br/>3.Participant successfully log into the main menu of the app|
+| Exceptions | 1. check if the participant has entered a valid username |
+| Related User Stories | Content Cell |
+
+
+
+| Item | Description |
+| --- | --- |
+| Use Case Name | SignUp |
+| Participating Actors | Participant |
+| Goal | create a new account |
+| Trigger | click sign up button |
+| Precondition | wants to sign up a new user account |
+| Postcondition | successfully signed up an user account |
+| Basic Flow | 1. Participant must provide a username that is not already exited in the database.<br/>2.Click signup button.<br/>3.Successfully signed up an new user account. |
+| Exceptions | 1. Check if the username is already exited. |
+| Related User Stories | Content Cell |
+
+
+
+| Item | Description |
+| --- | --- |
 | Use Case Name | Profile |
 | Participating Actors | Participant and Administrator |
 | Goal | Each individual Participant will be uniquely identified by the app system and by other Participant |
@@ -215,6 +243,8 @@
 | Basic Flow | 1.Participant enters a username <br/>2.Participant click sign up/new user button in the user login screen <br/>3.The system will automatically assigns an unique identification number for the participant and the identification number will be binded with that participant <br/>5.The system will later store all that participant   data using this identification number <br/>6.Other participants can find that participant through this identification number |
 | Exceptions | 1.The username cannot be longer than 15 characters. <br/>1.1System will display error message <br/>  1.2System will prompt user to enter a new name |
 | Related User Stories | US 03.01.01 |
+
+
 
 
 
