@@ -10,7 +10,7 @@
 * [Following Request Mockup](#following-request-mockup)
 * [Search User Mockup](#search-user-mockup)
 * [Following Mockup](#following-mockup)
-* [User Profile Mockup](##user-profile-mockup)
+* [User Profile Mockup](#user-profile-mockup)
 
 ## [Storyboard](#storyboard-1)
 
