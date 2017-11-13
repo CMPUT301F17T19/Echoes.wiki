@@ -10,6 +10,7 @@
 * [Following Request Mockup](#following-request-mockup)
 * [Search User Mockup](#search-user-mockup)
 * [Following Mockup](#following-mockup)
+* [User Profile Mockup](#userprofile-mockup)
 
 ## [Storyboard](#storyboard-1)
 
@@ -46,6 +47,9 @@
 
 ### Following Mockup
 ![](https://github.com/CMPUT301F17T19/Echoes/blob/master/modified_UI_MOCKUP/following_mockup.png)
+
+### User Profile Mockup
+![](https://github.com/CMPUT301F17T19/Echoes/blob/master/modified_UI_MOCKUP/User_Profile_Mockup.png)
 
 ## Storyboard
 ![](https://github.com/CMPUT301F17T19/Echoes/blob/master/modified_UI_MOCKUP/storyboard.png)
