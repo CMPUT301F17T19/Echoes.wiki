@@ -7,5 +7,5 @@
 ![](https://github.com/CMPUT301F17T19/Echoes/blob/master/doc/UML/Activities_UML.png)
 
 
-###Controllers
+### Controllers
 ![](https://github.com/CMPUT301F17T19/Echoes/blob/master/doc/UML/Controllers_UML.png)
