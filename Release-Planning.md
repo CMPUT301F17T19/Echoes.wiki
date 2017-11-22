@@ -1,5 +1,5 @@
 ## Major Use Cases / Minimum Viable Product
-   ### Project Part 4:
+## Project Part 4:
 ### Habits
 * UC 01.01 Add New Habit
 * UC 01.02 View A Habit
@@ -22,7 +22,7 @@
 * UC 04.02.01 Filter my habit history list
 * UC 04.03.01 Search for habit event
 
-   ### Project Part 5:
+## Project Part 5:
 ### Habit Following and Sharing
 * UC 05.01.01 Request to Follow
 * UC 05.02.01 Grant Permission to Follow
