@@ -34,7 +34,8 @@
 * [UC 06.04.01 Highlight Event](#uc-060401-highlight-event)
 
 ## [Offline Behaviour](#offline-behaviour-1)
-* [UC 07.01 Offline Behavior](#uc-0701-offline-behaviour)
+* [UC 07.01 Offline Behaviour: Add/Edit Habit](#uc-0701-offline-behaviour)
+* [UC 07.02 Offline Behavior: Add/Edit Habit Event](#uc-0701-offline-behaviour)
 
 ## Habits
 | Item | Description |
@@ -397,7 +398,7 @@ As a participant, I want to highlight habit events of mine or by participants I 
 
 ## Offline Behaviour
 
-### UC 07.01 Offline Behaviour
+### UC 07.01 Offline Behaviour: Add/Edit Habit
 | Item | Description |
 | --- | --- |
 | Use Case Name | Offline Behaviour |
