@@ -103,10 +103,10 @@
 | Use Case Name | ToDoList For Today |
 | Participating Actors | Participant |
 | Goal | Participant views a list of habits needs to do today |
-| Trigger | Participant clicks the TO DO TODAY button in Main Menu |
+| Trigger | Participant clicks the TO DO TODAY button in Navigation Bar |
 | Precondition | Participant wants to view a list of habits that needs to do today |
 | Postcondition | On success, a list of habits that Participant needs to do today displayed |
-| Basic Flow | 1. Participant clicks the TO DO TODAY button in Main Menu. <br/>2. System lists a list of habits that Participant needs to do today. |
+| Basic Flow | 1. Participant clicks the TO DO TODAY button in Navigation Bar. <br/>2. System lists a list of habits that Participant needs to do today. |
 | Exceptions | 2. There is no habit needs to do today. <br/>2.1 System displays an empty todo-list. |
 | Related User Stories | <ul><li> US 01.07.01: As a participant, I want to see what habits I need to do today.</li></ul> |
 
@@ -116,10 +116,10 @@
 | Use Case Name | View My Habits List |
 | Participating Actors | Participant |
 | Goal | Participant views My Habits list |
-| Trigger | Participant clicks the View My Habits button in Main Menu |
+| Trigger | Participant clicks the View My Habits button in Navigation Bar |
 | Precondition | Participant wants to view My Habits list and each habit status |
 | Postcondition | On success, a list of Participant's habits and habit statuses displayed |
-| Basic Flow | 1. Participant clicks the View My Habits button in Main Menu. <br/>2. System lists a list of Participant's habits, under each habit, a statistical number and a visual bar shows how closely Participant follows the plan. |
+| Basic Flow | 1. Participant clicks the View My Habits button in Navigation Bar. <br/>2. System lists a list of Participant's habits, under each habit, a statistical number and a visual bar shows how closely Participant follows the plan. |
 | Exceptions | 2. Participant has no habit. <br/>2.1 System displays an empty My Habit list. |
 | Related User Stories | <ul><li> US 01.08.01: As a participant, I want for each habit type, a visual and statistical habit status indicator to show how closely I am following its plan.</li></ul> |
 
@@ -208,7 +208,7 @@
 | Trigger | Click log in button |
 | Precondition | want to log in |
 | Postcondition | log into the app |
-| Basic Flow | 1. Participant provides/enters the correct username that is exited in the database.<br/>2.Click Log in button.<br/>3.Participant successfully log into the main menu of the app|
+| Basic Flow | 1. Participant provides/enters the correct username that is exited in the database.<br/>2.Click Log in button.<br/>3.Participant successfully log into the app|
 | Exceptions | 1. check if the participant has entered a valid username |
 | Related User Stories | Content Cell |
 
@@ -253,10 +253,10 @@
 | Use Case Name | View my habit history |
 | Participating Actors | Participant    |
 | Goal | Participant view the habit history as a list sorted in reverse chronological order |
-| Trigger | Participant clicks the HABIT HISTORY button in the main menu |
+| Trigger | Participant clicks the HABIT HISTORY button in the Navigation Bar |
 | Precondition | Participant is log in and want to view the habit history |
 | Postcondition | a list of habit history is displayed on MY HABIT HISTORY page, and sorted in reverse chronological order|
-| Basic Flow | 1. Participant clicks the HABIT HISTORY button in the main menu.<br/>2. System jumps to my habit history page and displays habit history list sorted in reverse chronological order. |
+| Basic Flow | 1. Participant clicks the HABIT HISTORY button in the Navigation Bar.<br/>2. System jumps to my habit history page and displays habit history list sorted in reverse chronological order. |
 | Exceptions | 2. No habit history to display.<br/>2.1 Displays an empty list. |
 | Related User Stories | UC 04.02.01<br/>UC 04.03.01 |
 
