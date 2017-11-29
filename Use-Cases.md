@@ -38,8 +38,8 @@
 * [UC 07.02 Offline Behavior: Add/Edit Habit Event](#uc-0702-offline-behaviour-addedit-habit-event)
 
 ## [Wow Factor](#wow-factor-1)
-* [UC 08.01]()
-* [UC 08.02]()
+* [UC 08.01](#uc-0801-comment-on-my-habit)
+* [UC 08.02](#uc-0802-comment-on-another-users-habit)
 
 ## Habits
 | Item | Description |
