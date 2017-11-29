@@ -428,7 +428,7 @@ As a participant, I want to highlight habit events of mine or by participants I 
 ### UC 08.01 Comment on My Habit
 | Item | Description |
 | --- | --- |
-| Use Case Name | Comment on Habit Event |
+| Use Case Name | Comment on My Habit |
 | Participating Actors | Participant |
 | Goal | Allow user to post a comment on their own, or another user's habit event.|
 | Trigger | Participant attempts to use app while not having an internet connection |
