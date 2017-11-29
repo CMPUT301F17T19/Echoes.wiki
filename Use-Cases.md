@@ -474,7 +474,7 @@ As a participant, I want to highlight habit events of mine or by participants I 
 ### UC 08.04 Kudos on Another User's Habit
 | Item | Description |
 | --- | --- |
-| Use Case Name | Kudos on My Habit |
+| Use Case Name | Kudos on Another User's Habit |
 | Participating Actors | Participant |
 | Goal |  Allow user to give another user's habit Kudos|
 | Trigger | User clicks on the Kudos button on another user's habit|
