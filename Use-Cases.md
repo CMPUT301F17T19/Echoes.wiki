@@ -410,7 +410,7 @@ As a participant, I want to highlight habit events of mine or by participants I 
 | Exceptions | If the participant attempts to use features that are not allowed without an internet connection they will be prompted to connect to the internet and try again |
 | Related User Stories | US 07.01.01 |
 
-### UC 07.01 Offline Behaviour: Add/Edit Habit Event
+### UC 07.02 Offline Behaviour: Add/Edit Habit Event
 | Item | Description |
 | --- | --- |
 | Use Case Name | Offline Behaviour |
