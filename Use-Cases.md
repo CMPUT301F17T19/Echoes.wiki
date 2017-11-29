@@ -458,7 +458,6 @@ As a participant, I want to highlight habit events of mine or by participants I 
 | Exceptions | If the phone is offlline, the user will not be able to access the comment system |
 | Related User Stories |  |
 
-WOW FACTOR
 ### UC 08.03 Kudos on My Habit
 | Item | Description |
 | --- | --- |
@@ -467,7 +466,20 @@ WOW FACTOR
 | Goal |  Allow user to give their habit Kudos|
 | Trigger | User clicks on the Kudos button on one of their Habits |
 | Precondition | The phone has a an internet connection |
-| Postcondition | A comment is visible on that Habit |
-| Basic Flow | 1. User clicks on the kudos button on a habit in the MY HABITS page. <br/>2. The Kudos counter is incremented and displayed under the habit|
+| Postcondition | The Kudos counter is incremented for that habit |
+| Basic Flow | 1. User clicks on the Kudos button on a habit in the MY HABITS page. <br/>2. The Kudos counter is incremented and displayed under the habit|
+| Exceptions | If the phone is offline, the user will not be able to access the kudos system |
+| Related User Stories |  |
+
+### UC 08.03 Kudos on Another User's Habit
+| Item | Description |
+| --- | --- |
+| Use Case Name | Kudos on My Habit |
+| Participating Actors | Participant |
+| Goal |  Allow user to give another user's habit Kudos|
+| Trigger | User clicks on the Kudos button on another user's habit|
+| Precondition | The phone has a an internet connection |
+| Postcondition | The Kudos counter is incremented for that habit |
+| Basic Flow | 1. User clicks on the Kudos button on a habit in the FOLLOWING page. <br/>2. The Kudos counter is incremented and displayed under the habit|
 | Exceptions | If the phone is offline, the user will not be able to access the kudos system |
 | Related User Stories |  |
