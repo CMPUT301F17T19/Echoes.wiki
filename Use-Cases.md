@@ -468,7 +468,7 @@ As a participant, I want to highlight habit events of mine or by participants I 
 | Precondition | The phone has a an internet connection |
 | Postcondition | The Kudos counter is incremented for that habit |
 | Basic Flow | 1. User clicks on the Kudos button on a habit in the MY HABITS page. <br/>2. The Kudos counter is incremented and displayed under the habit|
-| Exceptions | If the phone is offline, the user will not be able to access the kudos system |
+| Exceptions | 1. If the phone is offline, the user will not be able to access the kudos system <br/> 2. If the user has already given Kudos to this habit, the kudos will be removed instead.|
 | Related User Stories |  |
 
 ### UC 08.04 Kudos on Another User's Habit
@@ -481,5 +481,5 @@ As a participant, I want to highlight habit events of mine or by participants I 
 | Precondition | The phone has a an internet connection |
 | Postcondition | The Kudos counter is incremented for that habit |
 | Basic Flow | 1. User clicks on the Kudos button on a habit in the FOLLOWING page. <br/>2. The Kudos counter is incremented and displayed under the habit|
-| Exceptions | If the phone is offline, the user will not be able to access the kudos system |
+| Exceptions | 1. If the phone is offline, the user will not be able to access the kudos system <br/> 2. If the user has already given Kudos to this habit, the kudos will be removed instead.|
 | Related User Stories |  |
