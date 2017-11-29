@@ -441,7 +441,7 @@ As a participant, I want to highlight habit events of mine or by participants I 
 | Trigger | User clicks on the comment button on one of their Habits |
 | Precondition | The phone has a an internet connection |
 | Postcondition | A comment is visible on that Habit |
-| Basic Flow | 1. User clicks on the comment button on a habit in the FOLLOWING page. <br/>2. User is prompted to enter text. <br/> 3. User types their comment and clicks the submit button. <br/>4. The comment is displayed under the habit|
+| Basic Flow | 1. User clicks on the comment button on a habit in the MY HABITS page. <br/>2. User is prompted to enter text. <br/> 3. User types their comment and clicks the submit button. <br/>4. The comment is displayed under the habit|
 | Exceptions | If the phone is offlline, the user will not be able to access the comment system |
 | Related User Stories |  |
 
@@ -456,4 +456,18 @@ As a participant, I want to highlight habit events of mine or by participants I 
 | Postcondition | A comment is visible on that Habit |
 | Basic Flow | 1. User clicks on the comment button on a habit in the FOLLOWING page. <br/>2. User is prompted to enter text. <br/> 3. User types their comment and clicks the submit button. <br/>4. The comment is displayed under the habit|
 | Exceptions | If the phone is offlline, the user will not be able to access the comment system |
+| Related User Stories |  |
+
+WOW FACTOR
+### UC 08.03 Kudos on My Habit
+| Item | Description |
+| --- | --- |
+| Use Case Name | Kudos on My Habit |
+| Participating Actors | Participant |
+| Goal |  Allow user to give their habit Kudos|
+| Trigger | User clicks on the Kudos button on one of their Habits |
+| Precondition | The phone has a an internet connection |
+| Postcondition | A comment is visible on that Habit |
+| Basic Flow | 1. User clicks on the kudos button on a habit in the MY HABITS page. <br/>2. The Kudos counter is incremented and displayed under the habit|
+| Exceptions | If the phone is offline, the user will not be able to access the kudos system |
 | Related User Stories |  |
