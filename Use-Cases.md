@@ -471,7 +471,7 @@ As a participant, I want to highlight habit events of mine or by participants I 
 | Exceptions | If the phone is offline, the user will not be able to access the kudos system |
 | Related User Stories |  |
 
-### UC 08.03 Kudos on Another User's Habit
+### UC 08.04 Kudos on Another User's Habit
 | Item | Description |
 | --- | --- |
 | Use Case Name | Kudos on My Habit |
