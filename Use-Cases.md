@@ -44,17 +44,6 @@
 * [UC 08.04 Kudos on Another User's Habit](#uc-0804-kudos-on-another-users-habit)
 
 ## Habits
-| Item | Description |
-| --- | --- |
-| Use Case Name | Content Cell |
-| Participating Actors | Content Cell |
-| Goal | Content Cell |
-| Trigger | Content Cell |
-| Precondition | Content Cell |
-| Postcondition | Content Cell |
-| Basic Flow | Content Cell |
-| Exceptions | Content Cell |
-| Related User Stories | Content Cell |
 
 ### UC 01.01 Add New Habit
 | Item | Description |
