@@ -424,3 +424,16 @@ As a participant, I want to highlight habit events of mine or by participants I 
 | Related User Stories |  |
 
 ## Wow-Factor
+
+### UC 08.01 Comment on My Habit
+| Item | Description |
+| --- | --- |
+| Use Case Name | Comment on Habit Event |
+| Participating Actors | Participant |
+| Goal | Allow user to post a comment on their own, or another user's habit event.|
+| Trigger | Participant attempts to use app while not having an internet connection |
+| Precondition | The phone has a an internet connection |
+| Postcondition | A comment is visible on that Habit |
+| Basic Flow | 1.User clicks on the comment button on a habit in MY HABITS page. <br/>2. User is prompted to enter text. <br/> 3. User types their comment and clicks the submit button. <br/>4.The comment is displayed under the habit|
+| Exceptions | If the phone is offlline, the user will not be able to access the comment system |
+| Related User Stories |  |
