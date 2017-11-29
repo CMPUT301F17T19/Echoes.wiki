@@ -34,8 +34,8 @@
 * [UC 06.04.01 Highlight Event](#uc-060401-highlight-event)
 
 ## [Offline Behaviour](#offline-behaviour-1)
-* [UC 07.01 Offline Behaviour: Add/Edit Habit](#uc-0701-offline-behaviour)
-* [UC 07.02 Offline Behavior: Add/Edit Habit Event](#uc-0701-offline-behaviour)
+* [UC 07.01 Offline Behaviour: Add/Edit Habit](#uc-0701-offline-behaviour-addedit-habit)
+* [UC 07.02 Offline Behavior: Add/Edit Habit Event](#uc-0701-offline-behaviour-addedit-habit-event)
 
 ## Habits
 | Item | Description |
