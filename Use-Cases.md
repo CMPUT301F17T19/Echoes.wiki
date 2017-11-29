@@ -410,6 +410,17 @@ As a participant, I want to highlight habit events of mine or by participants I 
 | Exceptions | If the participant attempts to use features that are not allowed without an internet connection they will be prompted to connect to the internet and try again |
 | Related User Stories | US 07.01.01 |
 
-
+### UC 07.01 Offline Behaviour: Add/Edit Habit Event
+| Item | Description |
+| --- | --- |
+| Use Case Name | Offline Behaviour |
+| Participating Actors | Participant |
+| Goal | Add, edit, and delete habit events while offline.<br/> Synchronize changes when a connection is established. |
+| Trigger | Participant attempts to use app while not having an internet connection |
+| Precondition | The phone does not have an internet connection |
+| Postcondition | The phone gains an internet connection and changes are synchronized |
+| Basic Flow | 1. Participant uses app while not having an internet connection.<br/>2. Participant clicks Add Button in HABIT HISTORY page.<br/>3. See UC 02.01 Add New Habit<br/>4. Participant clicks a habit event item in HABIT HISTORY page.<br/>5. See UC 02.03 Edit A Habit<br/>6. Participant clicks a habit event item in HABIT HISTORY page.<br/>7. Participant clicks "Delete" button that is shown.<br/>8. See UC 02.04 Delete A Habit<br/>9. Participant gains an internet connection, all changes are synchronized  |
+| Exceptions | If the participant attempts to use features that are not allowed without an internet connection they will be prompted to connect to the internet and try again |
+| Related User Stories |  |
 
 ## Wow-Factor
