@@ -22,4 +22,7 @@
 
 ### WOW factor
 	Like the habit we made earlier
+
+### Offline Behavior
+	Show offline sync
 	
