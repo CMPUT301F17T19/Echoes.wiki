@@ -18,8 +18,6 @@
 ### Login Mockup
 ![](https://github.com/CMPUT301F17T19/Echoes/blob/master/modified_UI_MOCKUP/login.png)
 
-### Main Menu Mockup
-![](https://github.com/CMPUT301F17T19/Echoes/blob/master/modified_UI_MOCKUP/main_menu_mockup.png)
 
 ### My Habits Mockup
 ![](https://github.com/CMPUT301F17T19/Echoes/blob/master/modified_UI_MOCKUP/my_habits_mockup.png)
