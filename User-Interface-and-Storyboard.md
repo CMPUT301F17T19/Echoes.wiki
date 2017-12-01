@@ -16,7 +16,7 @@
 
 ## User Interface Mockups
 ### Login Mockup
-![](https://github.com/CMPUT301F17T19/Echoes/blob/master/modified_UI_MOCKUP/login_mockup.png)
+![](https://github.com/CMPUT301F17T19/Echoes/blob/master/modified_UI_MOCKUP/login.png)
 
 ### Main Menu Mockup
 ![](https://github.com/CMPUT301F17T19/Echoes/blob/master/modified_UI_MOCKUP/main_menu_mockup.png)
