@@ -1,5 +1,8 @@
 ## Video Demo Script
 
+### Specifications
+	Demo on a Nexus 6 phone, running API 26
+
 ### Sign up / Profile
 	Create a new account
 	Log in	
