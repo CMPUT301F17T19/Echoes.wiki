@@ -20,7 +20,7 @@
 
 
 ### My Habits Mockup
-![](https://github.com/CMPUT301F17T19/Echoes/blob/master/modified_UI_MOCKUP/my_habits.png)
+![](https://github.com/CMPUT301F17T19/Echoes/blob/master/modified_UI_MOCKUP/my_habit.png)
 
 ### Habit History Mockup
 ![](https://github.com/CMPUT301F17T19/Echoes/blob/master/modified_UI_MOCKUP/habit_history_mockup.png)
