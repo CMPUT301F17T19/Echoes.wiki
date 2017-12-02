@@ -1,5 +1,6 @@
 ## [User Interface Mockups](#user-interface-mockups-1)
 * [Login Mockup](#login-mockup)
+* [signup Mockup](#sighup-Mockup)
 * [My Habits Mockup](#my-habits-mockup)
 * [Habit History Mockup](#habit-history-mockup)
 * [Habit Event Detail Mockup](#habit-event-detail-mockup)
