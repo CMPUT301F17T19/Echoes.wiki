@@ -25,6 +25,14 @@
         Bottom Navigation Bar
               For all important activity can easily navigate through different activity by hitting the activity icon on the Bottom Navigation Bar 
 
+        Search edit text box
+
+        Comment edit text box
+
+        Recycler view item views
+
+        Comment  layout design
+
 
 
 ### Sign up / Profile
