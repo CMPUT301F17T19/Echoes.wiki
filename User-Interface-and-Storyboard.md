@@ -15,7 +15,10 @@
 
 ## User Interface Mockups
 ### Login Mockup
-![](https://github.com/CMPUT301F17T19/Echoes/blob/master/modified_UI_MOCKUP/login.png)
+![](https://github.com/CMPUT301F17T19/Echoes/blob/master/modified_UI_MOCKUP/login_mockup.png)
+
+### sighup Mockup
+![](https://github.com/CMPUT301F17T19/Echoes/blob/master/modified_UI_MOCKUP/sighup_mockup.png)
 
 
 ### My Habits Mockup
