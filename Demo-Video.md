@@ -25,6 +25,8 @@
         Bottom Navigation Bar
               For all important activity can easily navigate through different activity by hitting the activity icon on the Bottom Navigation Bar 
 
+        Allow slide to delete item in Recycler view
+
         Search edit text box
 
         Comment edit text box
