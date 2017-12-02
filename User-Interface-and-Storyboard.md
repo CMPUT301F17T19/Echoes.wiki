@@ -44,7 +44,7 @@
 ![](https://github.com/CMPUT301F17T19/Echoes/blob/master/modified_UI_MOCKUP/following_request_mockup.png)
 
 ### Search User Mockup
-![](https://github.com/CMPUT301F17T19/Echoes/blob/master/modified_UI_MOCKUP/SearchUsers-mockup.png)
+![](https://github.com/CMPUT301F17T19/Echoes/blob/master/modified_UI_MOCKUP/searchuser_mockup.png)
 
 ### Following Mockup
 ![](https://github.com/CMPUT301F17T19/Echoes/blob/master/modified_UI_MOCKUP/following_mockup.png)
