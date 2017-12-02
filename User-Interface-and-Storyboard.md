@@ -1,15 +1,15 @@
 ## [User Interface Mockups](#user-interface-mockups-1)
 * [Login Mockup](#login-mockup)
 * [signup Mockup](#signup-mockup)
+* [Today TODO List Mockup](#today-todo-list-mockup)
 * [My Habits Mockup](#my-habits-mockup)
 * [Habit History Mockup](#habit-history-mockup)
 * [Habit Event Detail Mockup](#habit-event-detail-mockup)
 * [Map Mockup](#map-mockup)
 * [Habit Details Mockup](#habit-details-mockup)
-* [Today TODO List Mockup](#today-todo-list-mockup)
-* [Following Request Mockup](#following-request-mockup)
-* [Search User Mockup](#search-user-mockup)
 * [Following Mockup](#following-mockup)
+* [Search User Mockup](#search-user-mockup)
+* [Following Request Mockup](#following-request-mockup)
 * [User Profile Mockup](#user-profile-mockup)
 
 ## [Storyboard](#storyboard-1)
@@ -21,6 +21,8 @@
 ### signup Mockup
 ![](https://github.com/CMPUT301F17T19/Echoes/blob/master/modified_UI_MOCKUP/signup_mockup.png)
 
+### Today TODO List Mockup
+![](https://github.com/CMPUT301F17T19/Echoes/blob/master/modified_UI_MOCKUP/todo_mockup.png)
 
 ### My Habits Mockup
 ![](https://github.com/CMPUT301F17T19/Echoes/blob/master/modified_UI_MOCKUP/myhabit_mockup.png)
@@ -37,17 +39,14 @@
 ### Habit Details Mockup
 ![](https://github.com/CMPUT301F17T19/Echoes/blob/master/modified_UI_MOCKUP/habitdetail_mockup.png)
 
-### Today TODO List Mockup
-![](https://github.com/CMPUT301F17T19/Echoes/blob/master/modified_UI_MOCKUP/todo_mockup.png)
-
-### Following Request Mockup
-![](https://github.com/CMPUT301F17T19/Echoes/blob/master/modified_UI_MOCKUP/following_request_mockup.png)
+### Following Mockup
+![](https://github.com/CMPUT301F17T19/Echoes/blob/master/modified_UI_MOCKUP/following_mockup.png)
 
 ### Search User Mockup
 ![](https://github.com/CMPUT301F17T19/Echoes/blob/master/modified_UI_MOCKUP/searchuser_mockup.png)
 
-### Following Mockup
-![](https://github.com/CMPUT301F17T19/Echoes/blob/master/modified_UI_MOCKUP/following_mockup.png)
+### Following Request Mockup
+![](https://github.com/CMPUT301F17T19/Echoes/blob/master/modified_UI_MOCKUP/following_request_mockup.png)
 
 ### User Profile Mockup
 ![](https://github.com/CMPUT301F17T19/Echoes/blob/master/modified_UI_MOCKUP/User_Profile_Mockup.png)
