@@ -28,10 +28,10 @@
 ![](https://github.com/CMPUT301F17T19/Echoes/blob/master/modified_UI_MOCKUP/myhabit_mockup.png)
 
 ### Habit History Mockup
-![](https://github.com/CMPUT301F17T19/Echoes/blob/master/modified_UI_MOCKUP/habit_history_mockup.png)
+![](https://github.com/CMPUT301F17T19/Echoes/blob/master/modified_UI_MOCKUP/habit_history_mockup1.png)
 
 ### Habit Event Detail Mockup
-![](https://github.com/CMPUT301F17T19/Echoes/blob/master/modified_UI_MOCKUP/habit_event_detail_mockup.png)
+![](https://github.com/CMPUT301F17T19/Echoes/blob/master/modified_UI_MOCKUP/habit_event_detail_mockup1.png)
 
 ### Map Mockup
 ![](https://github.com/CMPUT301F17T19/Echoes/blob/master/modified_UI_MOCKUP/map_mockup.png)
