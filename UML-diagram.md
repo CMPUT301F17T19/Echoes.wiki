@@ -1,6 +1,6 @@
 
 ### Models
-![](https://github.com/CMPUT301F17T19/Echoes/blob/master/doc/UML/UML3.png)
+![](https://github.com/CMPUT301F17T19/Echoes/blob/master/doc/UML/UML_model4.png)
 
 
 ### Activities
