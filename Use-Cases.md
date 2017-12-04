@@ -135,7 +135,7 @@
 | Trigger | Participant clicks "add" button in habit history |
 | Precondition | Participant is in habit history screen |
 | Postcondition | On success, a new habit event appears in habit history |
-| Basic Flow |1. The user clicks "add" button in habit history <br/> 2. The app prompts the user to enter a habit type, optional comment, optional image, optional location <br/> 3. The user provides habit type, image and / or comment and selects confirm <br/> 4. The new habit event is now in the user's habit history  |
+| Basic Flow |1. The user clicks "add" button in habit history <br/> 2. The app prompts the user to enter a habit type, optional comment, optional image, optional location <br/> 3. The user provides habit type, image, location and / or comment and selects save <br/> 4. The new habit event is now in the user's habit history  |
 | Exceptions |3.0 the attached image is larger than 65536 bytes <br/>3.1 the system refuses the image and the user may upload a new image <br/>4.0 the comment on the habit event is more than 20 characters long<br/>4.1 the app refuses to create the habit event until the comment is an appropriate length.|
 | Related User Stories | <ul><li>US 02.01.01 As a participant, I want to add a habit event to my habit history when I have done a habit as planned.<br/></li><li> US 02.02.01 As a participant, I want a habit event to have an optional comment of no more than 20 characters.<br/></li><li> US 02.03.01 As a participant, I want a habit event to have an optional photograph to record what happened.</li><li>US 02.07.01 As a system administrator, I want the storage for each photographic image to be under 65536 bytes.<br/></li></ul>|
 
@@ -163,7 +163,7 @@
 | Trigger | From habit history or following screen, user clicks on a habit, and selects edit |
 | Precondition | User wants to edit the details of a habit |
 | Postcondition | User has updated the details of the chosen habit event |
-| Basic Flow | 1. from the Habit History screen, the user clicks on a habit event<br/>2. the app displays information about that habit event<br/>3. the user clicks "edit"<br/>4. the user is prompted to enter new information for that habit event<br/>5. the user enters the desired information<br/>6. the user clicks "confirm"<br/>7. habit event information is updated in the habit history screen |
+| Basic Flow | 1. from the Habit History screen, the user clicks on a habit event<br/>2. the app displays information about that habit event<br/>3. the user clicks "edit"<br/>4. the user is prompted to enter new information for that habit event<br/>5. the user enters the desired information<br/>6. the user clicks "save"<br/>7. habit event information is updated in the habit history screen |
 | Exceptions | </br> |
 | Related User Stories | US 02.05.01 As a participant, I want to edit the details of a habit event of mine. |
 
