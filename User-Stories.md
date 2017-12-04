@@ -97,6 +97,6 @@ As a participant, I want to add, edit, or delete a habit event while offline, an
 
 Non-trivial requirement(s) of your choice that fit with the app, on approval from your TA
 
-An example could be collecting kudos or badges from other participants. Another example could be partnering for certain habits, like "play tennis".
-As a participant, I want to add kudos to the habits I like and add comment to habits.
+An example could be collecting kudos or badges from other participants. Another example could be partnering for certain habits, like "play tennis".<br/>
+As a participant, I want to add kudos on the habits I like and add comment on my habits and other user's habits.
 
