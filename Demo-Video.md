@@ -1,4 +1,6 @@
-## Video Demo Script
+## Video Demo
+
+[Link to Demo Video](https://www.youtube.com/watch?v=hmTKkFtE6T4)
 
 ### Specifications
 	Demo on a Nexus 6 phone, running API 26
