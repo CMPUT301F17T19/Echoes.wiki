@@ -1,7 +1,5 @@
 ## Video Demo Script
 
-Rough Recording: https://www.youtube.com/watch?v=ewg2YM8HnmA
-
 ### Specifications
 	Demo on a Nexus 6 phone, running API 26
 
